@@ -1,8 +1,8 @@
 # VEDL — Vedanta Limited (Metals & Mining)
-Evidence dossier generated 2026-11-23 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-11-27 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 90.8 · Stage 2 score 99.0 · score 20 sessions ago 75.4 · 60 sessions ago 75.4
-Price ₹235.53 · 12-month return -54.0% · -70.1% from 52-week high · RS rank 3.6 · stage-2 trend False · turnover ₹275.38 cr/day
+Price ₹245.31 · 12-month return -50.5% · -68.8% from 52-week high · RS rank 3.5 · stage-2 trend False · turnover ₹276.65 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 57.0% · QoQ % (previous QoQ -1.2%) · quarters of sequential growth in last 4: 3
@@ -15,7 +15,7 @@ CFO/PAT 2.27 · class: healthy · receivables growth -64.1% vs revenue 24.5% · 
 Net debt/EBITDA 0.87 · interest cover 13.1 · dilution -0.0% · ROE 42.6% · EBITDA/invested capital 43.4%
 
 ## Valuation
-Market cap ₹91970 cr · TTM P/E 4.3 · PEG 0.29 · EV/EBITDA 4.0 · EPS growth minus 12-month price return 68.9 pts
+Market cap ₹95789 cr · TTM P/E 4.5 · PEG 0.30 · EV/EBITDA 4.1 · EPS growth minus 12-month price return 65.4 pts
 
 ## Industry (same NSE industry, this scan)
 25 peers · 72% growing revenue >20% · 56% expanding EBITDA margin · median revenue YoY 35.6%
@@ -28,7 +28,6 @@ Discovery score 6.3 (order intensity 180d 0.00, capacity +0%, promoter money 0.0
 - date=2026-09-18 · desc=Credit Rating · rating_move=0.0 · url=https://nsearchives.nseindia.com/corporate/VEDL_18092026125001_VEDLSEIntimationCRISILRatingssigned.pdf
 - date=2026-08-13 · desc=Credit Rating · rating_move=0.0 · url=https://nsearchives.nseindia.com/corporate/VEDL_13082026203815_VEDLSEIntimationIndiaRatingssigned.pdf
 - date=2026-07-16 · desc=Credit Rating · rating_move=1.0 · fast_lane_reasons=credit rating upgrade · url=https://nsearchives.nseindia.com/corporate/VEDL_16072026163309_VEDLSEIntimationCreditRatingfinalsigned.pdf
-- date=2026-05-27 · desc=Credit Rating · rating_move=1.0 · fast_lane_reasons=credit rating upgrade · url=https://nsearchives.nseindia.com/corporate/VEDL_27052026165304_VEDLSEIntimationRatingsUpgradeVEDLVAMLTSPLcombinedsigned.pdf
 
 Flags: PAT up while CFO down
 

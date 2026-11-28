@@ -1,8 +1,8 @@
 # TTKPRESTIG — TTK Prestige Limited (Consumer Durables)
-Evidence dossier generated 2026-11-23 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-11-27 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 93.5 · Stage 2 score 98.4 · score 20 sessions ago 72.9 · 60 sessions ago 72.9
-Price ₹529.30 · 12-month return -19.9% · -24.6% from 52-week high · RS rank 39.3 · stage-2 trend False · turnover ₹27.48 cr/day
+Stage 1 score 93.5 · Stage 2 score 98.1 · score 20 sessions ago 72.9 · 60 sessions ago 72.9
+Price ₹530.40 · 12-month return -19.6% · -24.5% from 52-week high · RS rank 38.3 · stage-2 trend False · turnover ₹27.88 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 65.6% · QoQ % (previous QoQ 11.6%) · quarters of sequential growth in last 4: 3
@@ -15,10 +15,10 @@ CFO/PAT 1.31 · class: healthy · receivables growth -0.7% vs revenue 9.6% · in
 Net debt/EBITDA 0.06 · interest cover 41.6 · dilution 0.0% · ROE 8.1% · EBITDA/invested capital 15.5%
 
 ## Valuation
-Market cap ₹7250 cr · TTM P/E 30.2 · PEG 0.10 · EV/EBITDA 23.0 · EPS growth minus 12-month price return 219.9 pts
+Market cap ₹7265 cr · TTM P/E 30.3 · PEG 0.10 · EV/EBITDA 23.1 · EPS growth minus 12-month price return 219.6 pts
 
 ## Industry (same NSE industry, this scan)
-40 peers · 45% growing revenue >20% · 35% expanding EBITDA margin · median revenue YoY 17.8%
+40 peers · 45% growing revenue >20% · 32% expanding EBITDA margin · median revenue YoY 18.7%
 
 Discovery score 14.7 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 6.4 pts, turnaround False) · fast lane: False · source: confirmation
 

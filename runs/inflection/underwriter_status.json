@@ -1,50 +1,50 @@
 {
- "session": "2026-11-23",
+ "session": "2026-11-27",
  "queue": [
   {
-   "symbol": "FUSION",
+   "symbol": "SANDUMA",
    "trigger": "fast lane: fast_lane",
-   "dossier": "runs/inflection/dossiers/FUSION.md",
-   "price": 151.08,
-   "discovery_d": 12.7,
+   "dossier": "runs/inflection/dossiers/SANDUMA.md",
+   "price": 161.86,
+   "discovery_d": 6.1,
    "fast_lane": true,
-   "stage2_score": 168.2
+   "stage2_score": 195.0
+  },
+  {
+   "symbol": "ACUTAAS",
+   "trigger": "fast lane: fast_lane",
+   "dossier": "runs/inflection/dossiers/ACUTAAS.md",
+   "price": 4075.0,
+   "discovery_d": 10.0,
+   "fast_lane": true,
+   "stage2_score": 181.9
   },
   {
    "symbol": "LT",
    "trigger": "Stage 2 score moved 5+ points",
    "dossier": "runs/inflection/dossiers/LT.md",
-   "price": 4099.9,
+   "price": 4108.5,
    "discovery_d": 12.7,
    "fast_lane": true,
    "stage2_score": 158.4
   },
   {
-   "symbol": "AURIONPRO",
+   "symbol": "JSL",
    "trigger": "fast lane: fast_lane",
-   "dossier": "runs/inflection/dossiers/AURIONPRO.md",
-   "price": 555.4,
-   "discovery_d": 13.7,
+   "dossier": "runs/inflection/dossiers/JSL.md",
+   "price": 719.0,
+   "discovery_d": 7.3,
    "fast_lane": true,
-   "stage2_score": 154.6
+   "stage2_score": 156.0
   },
   {
-   "symbol": "RAJOOENG",
+   "symbol": "SUYOG",
    "trigger": "fast lane: fast_lane",
-   "dossier": "runs/inflection/dossiers/RAJOOENG.md",
-   "price": 54.38,
+   "dossier": "runs/inflection/dossiers/SUYOG.md",
+   "price": 463.05,
    "discovery_d": 5.0,
    "fast_lane": true,
-   "stage2_score": 146.2
-  },
-  {
-   "symbol": "HILINFRA",
-   "trigger": "fast lane: fast_lane",
-   "dossier": "runs/inflection/dossiers/HILINFRA.md",
-   "price": 85.12,
-   "discovery_d": 26.4,
-   "fast_lane": true,
-   "stage2_score": 138.0
+   "stage2_score": 149.8
   }
  ],
  "reviewed": [],

@@ -1,8 +1,8 @@
 # NEWGEN — Newgen Software Technologies Limited (Information Technology)
-Evidence dossier generated 2026-11-23 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-11-27 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 95.2 · Stage 2 score 101.8 · score 20 sessions ago 41.7 · 60 sessions ago 41.7
-Price ₹411.25 · 12-month return -55.3% · -55.2% from 52-week high · RS rank 9.5 · stage-2 trend False · turnover ₹25.90 cr/day
+Price ₹419.65 · 12-month return -52.8% · -53.4% from 52-week high · RS rank 10.0 · stage-2 trend False · turnover ₹24.38 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 31.7% · QoQ % (previous QoQ -21.2%) · quarters of sequential growth in last 4: 3
@@ -15,7 +15,7 @@ CFO/PAT 0.77 · class: healthy · receivables growth 27.2% vs revenue 5.9% · in
 Net debt/EBITDA -0.15 · interest cover 120.7 · dilution 0.7% · ROE 16.9% · EBITDA/invested capital 24.1%
 
 ## Valuation
-Market cap ₹5813 cr · TTM P/E 18.4 · PEG 0.24 · EV/EBITDA 13.4 · EPS growth minus 12-month price return 132.7 pts
+Market cap ₹5932 cr · TTM P/E 18.7 · PEG 0.24 · EV/EBITDA 13.7 · EPS growth minus 12-month price return 130.2 pts
 
 ## Industry (same NSE industry, this scan)
 40 peers · 57% growing revenue >20% · 42% expanding EBITDA margin · median revenue YoY 21.7%
