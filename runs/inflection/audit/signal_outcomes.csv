@@ -112,15 +112,15 @@ VAIBHAVGBL,2026-09-01,Credit Rating,credit rating upgrade,-1.2,,,credit rating u
 PHOENIXLTD,2026-09-01,Credit Rating,credit rating upgrade,7.5,,,credit rating upgrade
 TEXRAIL,2026-09-01,Bagging/Receiving of orders/contracts,order ≈31% of annual revenue (after firmness haircut),21.8,,,order
 ADANIPOWER,2026-09-01,Credit Rating,credit rating upgrade,5.1,,,credit rating upgrade
-KIRIINDUS,2026-08-31,Preferential issue,promoter puts in 8.84% of market cap at 100% of market price,8.1,,,promoter puts in
-E2E,2026-08-31,Bagging/Receiving of orders/contracts,order ≈273% of annual revenue (after firmness haircut),11.1,,,order
-ASTRAMICRO,2026-08-31,Credit Rating,credit rating upgrade,4.9,,,credit rating upgrade
-APOLLOPIPE,2026-08-31,Preferential issue,promoter puts in 13.33% of market cap at 100% of market price,-12.3,,,promoter puts in
-STLTECH,2026-08-29,Bagging/Receiving of orders/contracts,global Tier-1/hyperscale customer,25.0,,,global Tier-
-AVANTEL,2026-08-29,Bagging/Receiving of orders/contracts,order ≈50% of annual revenue (after firmness haircut),-0.8,,,order
-IDBI,2026-08-29,Credit Rating,credit rating upgrade,-2.3,,,credit rating upgrade
-TARIL,2026-08-29,Bagging/Receiving of orders/contracts,order ≈39% of annual revenue (after firmness haircut),-7.0,,,order
-MAXESTATES,2026-08-29,Preferential issue,promoter puts in 4.54% of market cap at 100% of market price,17.1,,,promoter puts in
+KIRIINDUS,2026-08-31,Preferential issue,promoter puts in 8.84% of market cap at 100% of market price,8.1,-3.1,,promoter puts in
+E2E,2026-08-31,Bagging/Receiving of orders/contracts,order ≈273% of annual revenue (after firmness haircut),11.1,-9.6,,order
+ASTRAMICRO,2026-08-31,Credit Rating,credit rating upgrade,4.9,10.3,,credit rating upgrade
+APOLLOPIPE,2026-08-31,Preferential issue,promoter puts in 13.33% of market cap at 100% of market price,-12.3,-16.7,,promoter puts in
+STLTECH,2026-08-29,Bagging/Receiving of orders/contracts,global Tier-1/hyperscale customer,25.0,-5.7,,global Tier-
+AVANTEL,2026-08-29,Bagging/Receiving of orders/contracts,order ≈50% of annual revenue (after firmness haircut),-0.8,-0.2,,order
+IDBI,2026-08-29,Credit Rating,credit rating upgrade,-2.3,-9.0,,credit rating upgrade
+TARIL,2026-08-29,Bagging/Receiving of orders/contracts,order ≈39% of annual revenue (after firmness haircut),-7.0,1.3,,order
+MAXESTATES,2026-08-29,Preferential issue,promoter puts in 4.54% of market cap at 100% of market price,17.1,26.7,,promoter puts in
 AADHARHFC,2026-08-28,Credit Rating- Revision,credit rating upgrade,-1.8,-4.2,,credit rating upgrade
 BANKINDIA,2026-08-28,Credit Rating,credit rating upgrade,-4.2,18.9,,credit rating upgrade
 JAINREC,2026-08-28,Credit Rating- Revision,credit rating upgrade,3.3,3.4,,credit rating upgrade
@@ -179,7 +179,6 @@ REFEX,2026-08-10,Credit Rating,credit rating upgrade,-4.2,-15.2,,credit rating u
 PREMIERPOL,2026-08-10,Credit Rating- Revision,credit rating upgrade,32.0,39.2,,credit rating upgrade
 RTNPOWER,2026-08-10,Credit Rating,credit rating upgrade,-13.0,-15.5,,credit rating upgrade
 CGCL,2026-08-07,Credit Rating- New,credit rating upgrade,23.4,11.0,,credit rating upgrade
-MIDWESTLTD,2026-08-07,Credit Rating,credit rating upgrade,-9.4,-10.9,,credit rating upgrade
 LT,2026-08-07,Bagging/Receiving of orders/contracts,order ≈108% of annual revenue (after firmness haircut),-0.4,4.0,,order
 PRSMJOHNSN,2026-08-06,Credit Rating- Revision,credit rating upgrade,0.2,-7.2,,credit rating upgrade
 BAJAJHCARE,2026-08-06,Credit Rating- Revision,credit rating upgrade,0.7,-0.2,,credit rating upgrade
@@ -434,6 +433,7 @@ CPPLUS,2026-04-10,Credit Rating,credit rating upgrade,30.9,85.4,102.0,credit rat
 SAMMAANCAP,2026-04-10,Credit Rating- Revision,credit rating upgrade,-9.0,8.1,-11.9,credit rating upgrade
 SHRIRAMFIN,2026-04-10,Credit Rating- Revision,credit rating upgrade,-7.1,-1.9,-5.0,credit rating upgrade
 SHRIRAMFIN,2026-04-09,Credit Rating,credit rating upgrade,-3.8,0.6,-3.5,credit rating upgrade
+RSWM,2026-04-09,Preferential issue,promoter puts in 3.79% of market cap at 100% of market price,13.4,32.0,48.4,promoter puts in
 ARSSBL,2026-04-09,Credit Rating- Revision,credit rating upgrade,0.8,-5.4,-11.9,credit rating upgrade
 EBGNG,2026-04-08,Credit Rating,credit rating upgrade,12.5,73.8,75.0,credit rating upgrade
 HFCL,2026-04-08,Bagging/Receiving of orders/contracts,order ≈24% of annual revenue (after firmness haircut); global Tier-1/hyperscale customer,89.7,166.7,178.3,order
@@ -486,9 +486,9 @@ JYOTISTRUC,2026-10-23,Bagging/Receiving of orders/contracts,order ≈54% of annu
 SUZLON,2026-10-30,Credit Rating,credit rating upgrade,,,,credit rating upgrade
 SINGERIND,2026-10-30,Credit Rating- Revision,credit rating upgrade,,,,credit rating upgrade
 KMEW,2026-10-30,Bagging/Receiving of orders/contracts,order ≈31% of annual revenue (after firmness haircut),,,,order
-AFCONS,2026-10-29,Bagging/Receiving of orders/contracts,order ≈21% of annual revenue (after firmness haircut),,,,order
-CGCL,2026-10-29,Credit Rating,credit rating upgrade,,,,credit rating upgrade
-GAEL,2026-10-29,Credit Rating,credit rating upgrade,,,,credit rating upgrade
+AFCONS,2026-10-29,Bagging/Receiving of orders/contracts,order ≈21% of annual revenue (after firmness haircut),2.0,,,order
+CGCL,2026-10-29,Credit Rating,credit rating upgrade,-3.3,,,credit rating upgrade
+GAEL,2026-10-29,Credit Rating,credit rating upgrade,-1.4,,,credit rating upgrade
 SUZLON,2026-10-28,Credit Rating,credit rating upgrade,-2.5,,,credit rating upgrade
 JYOTISTRUC,2026-10-28,Bagging/Receiving of orders/contracts,order ≈51% of annual revenue (after firmness haircut),17.7,,,order
 ASHIANA,2026-10-27,Credit Rating- Revision,credit rating upgrade,4.3,,,credit rating upgrade
@@ -539,3 +539,6 @@ RACLGEAR,2026-11-26,Credit Rating,credit rating upgrade,,,,credit rating upgrade
 CGCL,2026-11-25,Credit Rating,credit rating upgrade,,,,credit rating upgrade
 ADANIPOWER,2026-11-24,Credit Rating,credit rating upgrade,,,,credit rating upgrade
 RMC,2026-11-23,Bagging/Receiving of orders/contracts,order ≈41% of annual revenue (after firmness haircut),,,,order
+BPCL,2026-11-28,Capacity addition,capex ≥30% of market cap,,,,capex
+MUFIN,2026-11-28,Credit Rating,credit rating upgrade,,,,credit rating upgrade
+VERTOZ,2026-09-01,Preferential issue,promoter puts in 35.49% of market cap at 100% of market price,-0.4,,,promoter puts in

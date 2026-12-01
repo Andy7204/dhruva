@@ -1,8 +1,8 @@
 # APLLTD — Alembic Pharmaceuticals Limited (Unclassified)
-Evidence dossier generated 2026-11-27 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-11-30 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 91.3 · Stage 2 score 98.0 · score 20 sessions ago  · 60 sessions ago 
-Price ₹1013.40 · 12-month return 12.1% · -4.1% from 52-week high · RS rank 84.1 · stage-2 trend True · turnover ₹66.04 cr/day
+Price ₹1013.30 · 12-month return 11.9% · -4.1% from 52-week high · RS rank 82.7 · stage-2 trend True · turnover ₹67.12 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 52.2% · QoQ % (previous QoQ 16.4%) · quarters of sequential growth in last 4: 3
@@ -15,10 +15,10 @@ CFO/PAT 1.16 · class: healthy · receivables growth 4.8% vs revenue 10.3% · in
 Net debt/EBITDA 1.05 · interest cover 14.7 · dilution 0.0% · ROE 11.9% · EBITDA/invested capital 15.7%
 
 ## Valuation
-Market cap ₹19920 cr · TTM P/E 23.6 · PEG 0.20 · EV/EBITDA 19.1 · EPS growth minus 12-month price return 105.1 pts
+Market cap ₹19918 cr · TTM P/E 23.6 · PEG 0.20 · EV/EBITDA 19.1 · EPS growth minus 12-month price return 105.2 pts
 
 ## Industry (same NSE industry, this scan)
-710 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
+716 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
 
 Discovery score 14.0 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 6.2 pts, turnaround False) · fast lane: False · source: confirmation
 
@@ -41,7 +41,7 @@ Flags: none
 - 2026-11-04 · Press Release · Alembic Pharmaceuticals Limited has informed the Exchange regarding a press release dated November 04, 2026, titled "Press Release on the Unaudited Financial Results for the quarter and half year ende · https://nsearchives.nseindia.in/corporate/APLLTD_04112026143323_Intimation_Press_Releases_S.pdf
 - 2026-11-04 · Outcome of Board Meeting · Alembic Pharmaceuticals Limited has informed the Exchange regarding Outcome of Board Meeting held on November 04, 2026. · https://nsearchives.nseindia.in/corporate/APLLTD_04112026142853_UFR.pdf
 - 2026-11-04 · Outcome of Board Meeting · Alembic Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026. · https://nsearchives.nseindia.in/corporate/APLLTD_04112026142549_UFR.pdf
-- 2026-11-02 · Analysts/Institutional Investor Meet/Con. Call Updates · Updated link for the Post Results Conference Call · https://nsearchives.nseindia.in/corporate/APLLTD_02112026204336_APLPost_Result_Concall-Intimation_04112026_Signed.pdf
+- 2026-11-02 · Analysts/Institutional Investor Meet/Con. Call Updates · Updated link for the Post Results Conference Call · https://nsearchives.nseindia.com/corporate/APLLTD_02112026204336_APLPost_Result_Concall-Intimation_04112026_Signed.pdf
 - 2026-10-30 · Analysts/Institutional Investor Meet/Con. Call Updates · Alembic Pharmaceuticals Limited has informed the Exchange about Re-schedule of meet. · https://nsearchives.nseindia.com/corporate/APLLTD_30102026191948_APLPost_Result_Concall-Intimation_04112026.pdf
 - 2026-10-30 · Press Release · Alembic Pharmaceuticals Limited receives USFDA Final Approval for Venetoclax Tablets, 10 mg, 50 mg and 100 mg. · https://nsearchives.nseindia.com/corporate/APLLTD_30102026182836_APL-SE-Intimation-USFDAApproval-Venetoclax-30-10-2026.pdf
 

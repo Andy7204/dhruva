@@ -1,8 +1,8 @@
 # JSL — Jindal Stainless Limited (Metals & Mining)
-Evidence dossier generated 2026-11-27 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-11-30 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 47.8 · Stage 2 score 156.0 · score 20 sessions ago 36.3 · 60 sessions ago 36.3
-Price ₹719.00 · 12-month return -4.7% · -16.9% from 52-week high · RS rank 50.5 · stage-2 trend False · turnover ₹32.46 cr/day
+Stage 1 score 47.4 · Stage 2 score 155.6 · score 20 sessions ago 36.3 · 60 sessions ago 36.3
+Price ₹735.80 · 12-month return -1.4% · -15.0% from 52-week high · RS rank 54.6 · stage-2 trend False · turnover ₹34.37 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 18.2% · QoQ % (previous QoQ -0.5%) · quarters of sequential growth in last 4: 2
@@ -15,7 +15,7 @@ CFO/PAT 1.06 · class: healthy · receivables growth -0.7% vs revenue 9.3% · in
 Net debt/EBITDA 1.19 · interest cover 8.7 · dilution 0.0% · ROE 16.1% · EBITDA/invested capital 21.4%
 
 ## Valuation
-Market cap ₹59242 cr · TTM P/E 17.8 · PEG 1.64 · EV/EBITDA 11.4 · EPS growth minus 12-month price return 15.5 pts
+Market cap ₹60626 cr · TTM P/E 18.2 · PEG 1.68 · EV/EBITDA 11.6 · EPS growth minus 12-month price return 12.3 pts
 
 ## Industry (same NSE industry, this scan)
 25 peers · 72% growing revenue >20% · 56% expanding EBITDA margin · median revenue YoY 35.6%
@@ -29,6 +29,7 @@ Discovery score 7.3 (order intensity 180d 0.00, capacity +0%, promoter money 0.0
 Flags: PAT up while CFO down
 
 ## Recent relevant NSE filings (newest first)
+- 2026-11-30 · Press Release · Jindal Stainless Limited has informed the Exchange regarding a press release dated November 30, 2026, titled Jindal Stainless Jajpur achieves Zero Waste to Landfill certification with platinum rating  · https://nsearchives.nseindia.in/corporate/JSL_30112026161027_JSLSEintimationPR30112026sd.pdf
 - 2026-11-27 · Credit Rating · Jindal Stainless Limited has informed the Exchange about Credit Rating · https://nsearchives.nseindia.in/corporate/JSL_27112026131245_JSLCreditRating27112026sd.pdf
 - 2026-11-26 · Analysts/Institutional Investor Meet/Con. Call Updates · Jindal Stainless Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/JSL_26112026175526_JSLInvestorsmeetingsonDecmeber32026sd.pdf
 - 2026-11-18 · Press Release · Jindal Stainless Limited has informed the Exchange regarding a press release dated November 18, 2026, titled "Jindal Stainless secures three recognitions at ISA Steel Conclave 2026 for gender diversit · https://nsearchives.nseindia.in/corporate/JSL_18112026165241_JSLSEintimatiPRsd.pdf
@@ -43,6 +44,5 @@ Flags: PAT up while CFO down
 - 2026-10-22 · Outcome of Board Meeting · Jindal Stainless Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026. · https://nsearchives.nseindia.com/corporate/JSL_22102026152342_JSLRES.pdf
 - 2026-10-16 · Analysts/Institutional Investor Meet/Con. Call Updates · Jindal Stainless Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.com/corporate/JSL_16102026200229_JSLSeintimationinvestormeetsd.pdf
 - 2026-10-16 · Acquisition · Jindal Stainless Limited has informed the Exchange about Acquisition by Chromeni Steels Limited, a wholly owned subsidiary of the Company. · https://nsearchives.nseindia.com/corporate/JSL_16102026194543_JSLStockExchangeIntimationCSLOysterAcquisitionsd.pdf
-- 2026-10-15 · Press Release · Jindal Stainless Limited has informed the Exchange regarding a press release dated October 15, 2026, titled "Jindal Stainless deploys electric trucks for the first time, strengthens green mobility ini · https://nsearchives.nseindia.com/corporate/JSL_15102026090632_JSLSEPR151026sd.pdf
 
 Not available from free data: consensus estimates and revisions, order-book size, capacity and utilization, promoter pledges. Stage 3 must source these from filings, presentations and credible reports, or mark them unknown.

@@ -1,8 +1,8 @@
 # ACUTAAS — Acutaas Chemicals Limited (Healthcare)
-Evidence dossier generated 2026-11-27 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-11-30 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 75.1 · Stage 2 score 181.9 · score 20 sessions ago 53.3 · 60 sessions ago 53.3
-Price ₹4075.00 · 12-month return 117.7% · -0.1% from 52-week high · RS rank 94.9 · stage-2 trend True · turnover ₹237.86 cr/day
+Price ₹4085.00 · 12-month return 129.0% · 0.0% from 52-week high · RS rank 95.0 · stage-2 trend True · turnover ₹195.20 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 110.8% · QoQ % (previous QoQ -21.9%) · quarters of sequential growth in last 4: 3
@@ -15,7 +15,7 @@ CFO/PAT 0.82 · class: A productive growth investment · receivables growth 24.8
 Net debt/EBITDA 0.36 · interest cover 173.3 · dilution 0.0% · ROE 21.5% · EBITDA/invested capital 31.0%
 
 ## Valuation
-Market cap ₹33362 cr · TTM P/E  · PEG  · EV/EBITDA 64.3 · EPS growth minus 12-month price return  pts
+Market cap ₹33444 cr · TTM P/E  · PEG  · EV/EBITDA 64.5 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
 67 peers · 63% growing revenue >20% · 45% expanding EBITDA margin · median revenue YoY 24.6%
@@ -31,7 +31,7 @@ Flags: none
 - 2026-11-27 · Credit Rating · Acutaas Chemicals Limited has informed the Exchange about Credit Rating · https://nsearchives.nseindia.in/corporate/AMIORG_27112026175605_CoveringwithRatingletterSigned.pdf
 - 2026-11-19 · Analysts/Institutional Investor Meet/Con. Call Updates · Acutaas Chemicals Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/AMIORG_19112026121725_ScheduleofInvestorMeetSWSigned.pdf
 - 2026-11-07 · Analysts/Institutional Investor Meet/Con. Call Updates · Acutaas Chemicals Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/AMIORG_07112026105315_Schedule_of_Investor_MeetSWSigned.pdf
-- 2026-11-02 · Analysts/Institutional Investor Meet/Con. Call Updates · Acutaas Chemicals Limited has informed the Exchange about Transcript · https://nsearchives.nseindia.in/corporate/AMIORG_02112026180307_TranscriptmergedSigned.pdf
+- 2026-11-02 · Analysts/Institutional Investor Meet/Con. Call Updates · Acutaas Chemicals Limited has informed the Exchange about Transcript · https://nsearchives.nseindia.com/corporate/AMIORG_02112026180307_TranscriptmergedSigned.pdf
 - 2026-10-27 · Analysts/Institutional Investor Meet/Con. Call Updates · Acutaas Chemicals Limited has informed the Exchange about Link of Recording · https://nsearchives.nseindia.com/corporate/AMIORG_27102026181006_RecordingSigned.pdf
 - 2026-10-27 · Investor Presentation · Acutaas Chemicals Limited has informed the Exchange about Investor Presentation · https://nsearchives.nseindia.com/corporate/AMIORG_27102026130054_PresentationSignedFinal.pdf
 - 2026-10-27 · Press Release · Acutaas Chemicals Limited has informed the Exchange regarding a press release dated October 27, 2026, titled "Q2 & H1 FY27 Results". · https://nsearchives.nseindia.com/corporate/AMIORG_27102026125648_PressrealeaseSigned.pdf

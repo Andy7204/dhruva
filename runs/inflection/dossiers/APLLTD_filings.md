@@ -1,4 +1,4 @@
-# APLLTD — source filing text (extracted 2026-11-27 from NSE PDFs; first 8000 characters each)
+# APLLTD — source filing text (extracted 2026-11-30 from NSE PDFs; first 8000 characters each)
 
 ## 2026-11-26 · Analysts/Institutional Investor Meet/Con. Call Updates
 Source: https://nsearchives.nseindia.in/corporate/APLLTD_26112026122717_APL-Intimation-Conferences-2-3-Dec-2026.pdf
