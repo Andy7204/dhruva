@@ -162,3 +162,11 @@
 {"book": "B", "date": "2026-11-30", "liquidation_value": 970510.91, "nav": 970510.91, "pending_target": null, "recorded_at": "2026-12-01T03:25:46.399728+00:00", "weights": {"GOLD": 0.1736, "MOM30": 0.6537, "NDX": 0.1727}}
 {"book": "C", "date": "2026-11-30", "liquidation_value": 903394.74, "nav": 903394.74, "pending_target": null, "recorded_at": "2026-12-01T03:25:46.399728+00:00", "weights": {"LIQ": 1.0}}
 {"book": "N50", "date": "2026-11-30", "liquidation_value": 1131241.97, "nav": 1165992.22, "pending_target": null, "recorded_at": "2026-12-01T03:25:46.399728+00:00", "weights": {"N50": 1.0}}
+{"book": "A", "date": "2026-12-01", "liquidation_value": 996915.22, "nav": 996999.88, "reconstructed": true, "recorded_at": "2026-12-02T16:40:14.109860+00:00"}
+{"book": "A", "date": "2026-12-02", "liquidation_value": 989469.21, "nav": 989469.21, "pending_target": null, "recorded_at": "2026-12-02T16:40:14.109860+00:00", "weights": {"GOLD": 0.2526, "MIDMOM50": 0.7474}}
+{"book": "B", "date": "2026-12-01", "liquidation_value": 967484.77, "nav": 967484.77, "reconstructed": true, "recorded_at": "2026-12-02T16:40:14.109860+00:00"}
+{"book": "B", "date": "2026-12-02", "liquidation_value": 965215.47, "nav": 965215.47, "pending_target": null, "recorded_at": "2026-12-02T16:40:14.109860+00:00", "weights": {"GOLD": 0.1742, "MOM30": 0.6484, "NDX": 0.1774}}
+{"book": "C", "date": "2026-12-01", "liquidation_value": 903513.78, "nav": 903513.78, "reconstructed": true, "recorded_at": "2026-12-02T16:40:14.109860+00:00"}
+{"book": "C", "date": "2026-12-02", "liquidation_value": 903632.84, "nav": 903632.84, "pending_target": null, "recorded_at": "2026-12-02T16:40:14.109860+00:00", "weights": {"LIQ": 1.0}}
+{"book": "N50", "date": "2026-12-01", "liquidation_value": 1122154.43, "nav": 1154518.58, "reconstructed": true, "recorded_at": "2026-12-02T16:40:14.109860+00:00"}
+{"book": "N50", "date": "2026-12-02", "liquidation_value": 1114268.86, "nav": 1144562.58, "pending_target": null, "recorded_at": "2026-12-02T16:40:14.109860+00:00", "weights": {"N50": 1.0}}
