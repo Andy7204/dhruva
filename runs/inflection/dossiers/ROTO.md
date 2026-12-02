@@ -1,8 +1,8 @@
 # ROTO — Roto Pumps Limited (Unclassified)
-Evidence dossier generated 2026-11-23 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-02 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 91.3 · Stage 2 score 98.1 · score 20 sessions ago  · 60 sessions ago 
-Price ₹71.30 · 12-month return 23.4% · -7.4% from 52-week high · RS rank 75.7 · stage-2 trend False · turnover ₹13.80 cr/day
+Price ₹70.50 · 12-month return 13.2% · -8.4% from 52-week high · RS rank 73.7 · stage-2 trend False · turnover ₹14.30 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 54.6% · QoQ % (previous QoQ -7.0%) · quarters of sequential growth in last 4: 3
@@ -15,10 +15,10 @@ CFO/PAT 1.49 · class: healthy · receivables growth 1.6% vs revenue -3.1% · in
 Net debt/EBITDA 0.06 · interest cover 39.5 · dilution 0.0% · ROE 10.3% · EBITDA/invested capital 21.7%
 
 ## Valuation
-Market cap ₹1344 cr · TTM P/E 19.8 · PEG 0.08 · EV/EBITDA 23.9 · EPS growth minus 12-month price return 176.6 pts
+Market cap ₹1329 cr · TTM P/E 19.5 · PEG 0.08 · EV/EBITDA 23.6 · EPS growth minus 12-month price return 186.8 pts
 
 ## Industry (same NSE industry, this scan)
-714 peers · 53% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 21.6%
+710 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.0%
 
 Discovery score 15.0 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 9.7 pts, turnaround False) · fast lane: False · source: confirmation
 
@@ -30,6 +30,5 @@ Flags: inventory growing much faster than revenue
 - 2026-09-29 · Press Release · Roto Pumps Limited has informed the Exchange regarding a press release dated September 29, 2026, titled "Launch of 'HYGENIX' series - next generation hygienic food pumping solutions". · https://nsearchives.nseindia.com/corporate/ROTO_29092026190054_SE_Intimation_press_release.pdf
 - 2026-08-08 · Outcome of Board Meeting · Roto Pumps Limited has informed the Exchange regarding Outcome of Board Meeting held on August 08, 2026. · https://nsearchives.nseindia.com/corporate/ROTO_08082026191250_SE_Intimation_Outcome.pdf
 - 2026-08-08 · Outcome of Board Meeting · Roto Pumps Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026. · https://nsearchives.nseindia.com/corporate/ROTO_08082026190404_SE_Intimation_Results.pdf
-- 2026-05-27 · Outcome of Board Meeting · Roto Pumps Limited has submitted to the Exchange, the financial results for the period ended March 31, 2026. · https://nsearchives.nseindia.com/corporate/ROTO_27052026203924_SE_Intimation_Results_Signed.pdf
 
 Not available from free data: consensus estimates and revisions, order-book size, capacity and utilization, promoter pledges. Stage 3 must source these from filings, presentations and credible reports, or mark them unknown.

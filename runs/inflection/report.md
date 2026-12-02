@@ -1,13 +1,13 @@
-# Dhruva inflection report — 2026-11-30
+# Dhruva inflection report — 2026-12-02
 
 Paper research, not investment advice. The model portfolio is paper; your holdings change only after you confirm a trade.
 
 ## Fast lane (material filings this week)
+- DIACABS 2026-12-02: Bagging/Receiving of orders/contracts — order ≈27% of annual revenue (after firmness haircut) (price ₹346.70001220703125)
+- GLENMARK 2026-12-02: Credit Rating- Revision — credit rating upgrade (price ₹2912.39990234375)
+- NYKAA 2026-12-01: Credit Rating — credit rating upgrade (price ₹359.0)
+- HEROMOTOCO 2026-12-01: Credit Rating- Revision — credit rating upgrade (price ₹5450.0)
 - BPCL 2026-11-28: Capacity addition — capex ≥30% of market cap (price ₹308.54998779296875)
-- MUFIN 2026-11-28: Credit Rating — credit rating upgrade (price ₹133.3800048828125)
-- ACUTAAS 2026-11-27: Credit Rating — credit rating upgrade (price ₹4075.0)
-- SUYOG 2026-11-27: Credit Rating- Revision — credit rating upgrade (price ₹463.0499877929688)
-- JSL 2026-11-27: Credit Rating — credit rating upgrade (price ₹719.0)
 
 ## State changes today
 | Company | From | To | Paper amount | Price | Reason |
@@ -71,38 +71,38 @@ Paper research, not investment advice. The model portfolio is paper; your holdin
 | KECL | 16 | — | 11.0 | -22.9 | YELLOW | RESEARCH | 2026-10-22 |
 
 ## Stage 2 finalists (quantitative; the Stage 3 queue picks from here)
-- ACUTAAS (Healthcare): discovery 10.0, confirmation 75.1, source fast_lane
-- MUFIN (Unclassified): discovery 6.9, confirmation 64.8, source fast_lane
+- NYKAA (Consumer Services): discovery 5.8, confirmation 80.3, source fast_lane
+- HEROMOTOCO (Automobile and Auto Components): discovery 7.3, confirmation 64.4, source fast_lane
+- DIACABS (Capital Goods): discovery 40.0, confirmation 62.4, source fast_lane,discovery
 - BPCL (Oil Gas & Consumable Fuels): discovery 0.0, confirmation 58.1, source fast_lane
-- JSL (Metals & Mining): discovery 7.3, confirmation 47.4, source fast_lane
-- SUYOG (Unclassified): discovery 5.0, confirmation 43.5, source fast_lane
+- GLENMARK (Healthcare): discovery 5.2, confirmation 38.2, source fast_lane
 - NEWGEN (Information Technology): discovery 13.3, confirmation 95.2, source confirmation
 - VEDL (Metals & Mining): discovery 6.3, confirmation 90.8, source confirmation
-- NAVINFLUOR (Chemicals): discovery 7.2, confirmation 92.1, source confirmation
 - TTKPRESTIG (Consumer Durables): discovery 14.7, confirmation 93.5, source confirmation
-- APLLTD (Unclassified): discovery 14.0, confirmation 91.3, source confirmation
+- ROTO (Unclassified): discovery 15.0, confirmation 91.3, source confirmation
+- APLLTD (Unclassified): discovery 14.0, confirmation 91.2, source confirmation
 
 ## Stage 3 queue (underwritten in Claude Code sessions)
-- ACUTAAS: fast lane: fast_lane
-- MUFIN: fast lane: fast_lane
+- NYKAA: fast lane: fast_lane
+- HEROMOTOCO: fast lane: fast_lane
+- DIACABS: fast lane: fast_lane,discovery
 - BPCL: fast lane: fast_lane
-- JSL: fast lane: fast_lane
-- SUYOG: fast lane: fast_lane
+- GLENMARK: fast lane: fast_lane
 
-## Missed-winner audit (674 cases logged; 132 new today)
-- NAVINFLUOR: +22.2% vs Nifty 500 since 2026-10-28 — material signal logged but not escalated
-- APLLTD: +29.4% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
-- ASAHIINDIA: +28.6% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
-- DIVISLAB: +27.2% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
-- ICIL: +49.9% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
-- SPORTKING: +25.9% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
-- PANACHE: +29.1% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
-- MCX: +28.9% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
-- OBEROIRLTY: +24.0% vs Nifty 500 since 2026-10-28 — material signal logged but not escalated
-- SAILIFE: +22.9% vs Nifty 500 since 2026-10-28 — no deterministic signal before the move
+## Missed-winner audit (827 cases logged; 153 new today)
+- APLLTD: +31.6% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+- NAVINFLUOR: +25.7% vs Nifty 500 since 2026-10-30 — material signal logged but not escalated
+- ASAHIINDIA: +30.5% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+- SUBEXLTD: +29.5% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+- VRLLOG: +29.7% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+- ICIL: +50.6% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+- DIVISLAB: +27.3% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+- SPORTKING: +42.2% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+- TVSSCS: +23.0% vs Nifty 500 since 2026-10-30 — material signal logged but not escalated
+- SAILIFE: +20.5% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
 
 ## Cash
-Your confirmed cash ₹20,000 · confirmed holdings: none · starter ₹2,500, build +₹3,000, core to ₹10,000; at most 4 open starters and 2 new a month.
+Your confirmed cash ₹30,000 · confirmed holdings: none · starter ₹2,500, build +₹3,000, core to ₹10,000; at most 4 open starters and 2 new a month.
 
 ## Final output
 BEST CURRENT OPPORTUNITY: STLTECH
