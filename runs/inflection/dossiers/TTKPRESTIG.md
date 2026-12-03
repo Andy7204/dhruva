@@ -1,8 +1,8 @@
 # TTKPRESTIG — TTK Prestige Limited (Consumer Durables)
-Evidence dossier generated 2026-12-02 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-03 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 93.5 · Stage 2 score 98.1 · score 20 sessions ago 72.9 · 60 sessions ago 72.9
-Price ₹516.40 · 12-month return -21.8% · -26.5% from 52-week high · RS rank 32.5 · stage-2 trend False · turnover ₹34.09 cr/day
+Stage 1 score 95.0 · Stage 2 score 99.6 · score 20 sessions ago 72.9 · 60 sessions ago 72.9
+Price ₹517.15 · 12-month return -19.7% · -26.4% from 52-week high · RS rank 33.3 · stage-2 trend False · turnover ₹34.20 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 65.6% · QoQ % (previous QoQ 11.6%) · quarters of sequential growth in last 4: 3
@@ -15,30 +15,15 @@ CFO/PAT 1.31 · class: healthy · receivables growth -0.7% vs revenue 9.6% · in
 Net debt/EBITDA 0.06 · interest cover 41.6 · dilution 0.0% · ROE 8.1% · EBITDA/invested capital 15.5%
 
 ## Valuation
-Market cap ₹7073 cr · TTM P/E 29.5 · PEG 0.09 · EV/EBITDA 22.5 · EPS growth minus 12-month price return 221.8 pts
+Market cap ₹7083 cr · TTM P/E 29.5 · PEG 0.09 · EV/EBITDA 22.5 · EPS growth minus 12-month price return 219.7 pts
 
 ## Industry (same NSE industry, this scan)
 40 peers · 45% growing revenue >20% · 32% expanding EBITDA margin · median revenue YoY 18.7%
 
-Discovery score 14.7 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 6.4 pts, turnaround False) · fast lane: False · source: confirmation
+Discovery score 14.7 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 6.4 pts, turnaround False) · fast lane: False · source: confirmation,discovery_jump
 
 Flags: none
 
 ## Recent relevant NSE filings (newest first)
-- 2026-12-01 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_01122026164921_CoverringLetter_07122026_Intimation_Signed.pdf
-- 2026-11-17 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Outcome · https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_17112026120534_Outcome_Avendus_Call_Signed.pdf
-- 2026-11-11 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_11112026182443_Intimation_of_Analyst_Call_signedpdf.pdf
-- 2026-11-11 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Transcript · https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_11112026182133_Notice_Stock_Exchange_Transcript_2026_signed.pdf
-- 2026-11-06 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Link of Recording · https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_06112026174114_CoverringLetter_AudioRecordings_Signed.pdf
-- 2026-11-06 · Outcome of Board Meeting · TTK Prestige Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026. · https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_06112026162223_OutcomeoftheBM_November062026_Combined_Signed.pdf
-- 2026-11-06 · Investor Presentation · TTK Prestige Limited has informed the Exchange about Investor Presentation · https://nsearchives.nseindia.in/corporate/TTKPRESTIG1_06112026133612_CoverringLetter_Gist_signed.pdf
-- 2026-10-15 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_15102026170945_SE_Intimation_EarningCall_11062026_signed.pdf
-- 2026-08-14 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Outcome of Analyst meeting held on August 14, 2026 · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_14082026165959_CoverringLetter_outcome_signed.pdf
-- 2026-08-05 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Schedule of meet to be held on August 14, 2026 · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_05082026161333_CoverringLetter_Intimation_Signed.pdf
-- 2026-07-31 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Earnings Call Transcript held on July 28, 2026 · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_31072026173213_Notice_SE_Transcript_July282026_signed.pdf
-- 2026-07-28 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Link of Audio Recording of the Earnings Call held on July 28, 2026 · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_28072026173734_Analyst_Call_Recording_270726_signed.pdf
-- 2026-07-28 · Investor Presentation · TTK Prestige Limited has informed the Exchange about Investor Presentation · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_28072026130812_Data_to_be_shared_with_Analysts_singed.pdf
-- 2026-07-28 · Outcome of Board Meeting · TTK Prestige Limited has submitted to the Exchange, the financial results for the period ended Jun 30, 2026. · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_28072026125514_Outcome_of_BM_Signed.pdf
-- 2026-07-10 · Analysts/Institutional Investor Meet/Con. Call Updates · TTK Prestige Limited has informed the Exchange about Intimation of Earnings Call · https://nsearchives.nseindia.com/corporate/TTKPRESTIG1_10072026185955_NoticeofAnalystCall_invite_signed.pdf
 
 Not available from free data: consensus estimates and revisions, order-book size, capacity and utilization, promoter pledges. Stage 3 must source these from filings, presentations and credible reports, or mark them unknown.

@@ -1,6 +1,6 @@
 {
  "A": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "cash_weight": 0.0,
   "costs": 2694.61,
   "label": "A \u00b7 Midcap Momentum 50 + gold",
@@ -9,20 +9,20 @@
    "GOLD": 0.3,
    "MIDMOM50": 0.7
   },
-  "liquidation_value": 989469.21,
-  "nav": 989469.21,
-  "next_review_in": 210,
+  "liquidation_value": 997268.19,
+  "nav": 997454.91,
+  "next_review_in": 209,
   "pending_target": null,
   "strategy": "Midcap Momentum 50 70% + Gold 30%, yearly",
   "tax_paid": 0.0,
   "trades": 2,
   "weights": {
-   "GOLD": 0.2526,
-   "MIDMOM50": 0.7474
+   "GOLD": 0.254,
+   "MIDMOM50": 0.746
   }
  },
  "B": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "cash_weight": -0.0,
   "costs": 2193.42,
   "label": "B \u00b7 Momentum 30 + gold + Nasdaq-100",
@@ -32,41 +32,41 @@
    "MOM30": 0.6,
    "NDX": 0.2
   },
-  "liquidation_value": 965215.47,
-  "nav": 965215.47,
-  "next_review_in": 210,
+  "liquidation_value": 970524.66,
+  "nav": 970524.66,
+  "next_review_in": 209,
   "pending_target": null,
   "strategy": "Momentum 30 60% + Gold 20% + Nasdaq-100 20%, yearly",
   "tax_paid": 0.0,
   "trades": 3,
   "weights": {
-   "GOLD": 0.1742,
-   "MOM30": 0.6484,
-   "NDX": 0.1774
+   "GOLD": 0.1756,
+   "MOM30": 0.6479,
+   "NDX": 0.1765
   }
  },
  "C": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "cash_weight": -0.0,
-  "costs": 6150.37,
+  "costs": 9304.04,
   "label": "C \u00b7 Accelerating dual momentum (aggressive)",
-  "last_decision": "2026-11-02",
+  "last_decision": "2026-12-02",
   "last_target": {
-   "LIQ": 1.0
+   "MIDMOM50": 1.0
   },
-  "liquidation_value": 903632.84,
-  "nav": 903632.84,
-  "next_review_in": 21,
+  "liquidation_value": 900598.25,
+  "nav": 900598.25,
+  "next_review_in": 20,
   "pending_target": null,
   "strategy": "Accelerating dual momentum (Mom30, Midcap Mom50, Nasdaq-100, gold)",
   "tax_paid": 0.0,
-  "trades": 3,
+  "trades": 5,
   "weights": {
-   "LIQ": 1.0
+   "MIDMOM50": 1.0
   }
  },
  "N50": {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "cash_weight": -0.0,
   "costs": 999.0,
   "label": "Nifty 50 buy and hold (benchmark)",
@@ -74,8 +74,8 @@
   "last_target": {
    "N50": 1.0
   },
-  "liquidation_value": 1114268.86,
-  "nav": 1144562.58,
+  "liquidation_value": 1113507.78,
+  "nav": 1143602.14,
   "next_review_in": null,
   "pending_target": null,
   "strategy": "Nifty 50 buy and hold (benchmark)",

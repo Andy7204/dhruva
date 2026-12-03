@@ -1,47 +1,47 @@
 [
  {
-  "symbol": "NYKAA",
-  "trigger": "fast lane: fast_lane",
-  "dossier": "runs/inflection/dossiers/NYKAA.md",
-  "price": 360.4,
-  "discovery_d": 5.8,
-  "fast_lane": true,
-  "stage2_score": 187.7
+  "symbol": "VEDL",
+  "trigger": "first review",
+  "dossier": "runs/inflection/dossiers/VEDL.md",
+  "price": 239.25,
+  "discovery_d": 1.3,
+  "fast_lane": false,
+  "stage2_score": 100.4
  },
  {
-  "symbol": "HEROMOTOCO",
-  "trigger": "fast lane: fast_lane",
-  "dossier": "runs/inflection/dossiers/HEROMOTOCO.md",
-  "price": 5352.0,
-  "discovery_d": 7.3,
-  "fast_lane": true,
-  "stage2_score": 169.4
+  "symbol": "ROTO",
+  "trigger": "first review",
+  "dossier": "runs/inflection/dossiers/ROTO.md",
+  "price": 70.35,
+  "discovery_d": 15.0,
+  "fast_lane": false,
+  "stage2_score": 99.6
  },
  {
-  "symbol": "DIACABS",
-  "trigger": "fast lane: fast_lane,discovery",
-  "dossier": "runs/inflection/dossiers/DIACABS.md",
-  "price": 346.7,
-  "discovery_d": 40.0,
-  "fast_lane": true,
-  "stage2_score": 167.4
+  "symbol": "TTKPRESTIG",
+  "trigger": "first review",
+  "dossier": "runs/inflection/dossiers/TTKPRESTIG.md",
+  "price": 517.15,
+  "discovery_d": 14.7,
+  "fast_lane": false,
+  "stage2_score": 99.6
  },
  {
-  "symbol": "BPCL",
-  "trigger": "fast lane: fast_lane",
-  "dossier": "runs/inflection/dossiers/BPCL.md",
-  "price": 290.95,
-  "discovery_d": 0.0,
-  "fast_lane": true,
-  "stage2_score": 165.6
+  "symbol": "APLLTD",
+  "trigger": "first review",
+  "dossier": "runs/inflection/dossiers/APLLTD.md",
+  "price": 1035.7,
+  "discovery_d": 14.0,
+  "fast_lane": false,
+  "stage2_score": 99.5
  },
  {
-  "symbol": "GLENMARK",
-  "trigger": "fast lane: fast_lane",
-  "dossier": "runs/inflection/dossiers/GLENMARK.md",
-  "price": 2912.4,
-  "discovery_d": 5.2,
-  "fast_lane": true,
-  "stage2_score": 145.0
+  "symbol": "AKUMS",
+  "trigger": "first review",
+  "dossier": "runs/inflection/dossiers/AKUMS.md",
+  "price": 818.3,
+  "discovery_d": 2.5,
+  "fast_lane": false,
+  "stage2_score": 98.8
  }
 ]

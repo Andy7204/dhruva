@@ -1,4 +1,4 @@
-# Dhruva inflection report — 2026-12-02
+# Dhruva inflection report — 2026-12-03
 
 Paper research, not investment advice. The model portfolio is paper; your holdings change only after you confirm a trade.
 
@@ -71,35 +71,35 @@ Paper research, not investment advice. The model portfolio is paper; your holdin
 | KECL | 16 | — | 11.0 | -22.9 | YELLOW | RESEARCH | 2026-10-22 |
 
 ## Stage 2 finalists (quantitative; the Stage 3 queue picks from here)
-- NYKAA (Consumer Services): discovery 5.8, confirmation 80.3, source fast_lane
-- HEROMOTOCO (Automobile and Auto Components): discovery 7.3, confirmation 64.4, source fast_lane
-- DIACABS (Capital Goods): discovery 40.0, confirmation 62.4, source fast_lane,discovery
-- BPCL (Oil Gas & Consumable Fuels): discovery 0.0, confirmation 58.1, source fast_lane
-- GLENMARK (Healthcare): discovery 5.2, confirmation 38.2, source fast_lane
-- NEWGEN (Information Technology): discovery 13.3, confirmation 95.2, source confirmation
-- VEDL (Metals & Mining): discovery 6.3, confirmation 90.8, source confirmation
-- TTKPRESTIG (Consumer Durables): discovery 14.7, confirmation 93.5, source confirmation
-- ROTO (Unclassified): discovery 15.0, confirmation 91.3, source confirmation
-- APLLTD (Unclassified): discovery 14.0, confirmation 91.2, source confirmation
+- VEDL (Metals & Mining): discovery 1.3, confirmation 92.2, source confirmation
+- ROTO (Unclassified): discovery 15.0, confirmation 92.8, source confirmation
+- TTKPRESTIG (Consumer Durables): discovery 14.7, confirmation 95.0, source confirmation,discovery_jump
+- APLLTD (Unclassified): discovery 14.0, confirmation 92.7, source confirmation
+- AKUMS (Healthcare): discovery 2.5, confirmation 92.0, source confirmation
+- JARO (Unclassified): discovery 14.8, confirmation 91.5, source confirmation,discovery_jump
+- NEWGEN (Information Technology): discovery 13.3, confirmation 91.7, source confirmation,discovery_jump
+- HINDZINC (Metals & Mining): discovery 1.7, confirmation 89.8, source confirmation
+- GANDHAR (Unclassified): discovery 0.4, confirmation 90.9, source confirmation
+- SANOFI (Unclassified): discovery 11.8, confirmation 90.9, source confirmation,discovery_jump
 
 ## Stage 3 queue (underwritten in Claude Code sessions)
-- NYKAA: fast lane: fast_lane
-- HEROMOTOCO: fast lane: fast_lane
-- DIACABS: fast lane: fast_lane,discovery
-- BPCL: fast lane: fast_lane
-- GLENMARK: fast lane: fast_lane
+- VEDL: first review
+- ROTO: first review
+- TTKPRESTIG: first review
+- APLLTD: first review
+- AKUMS: first review
 
-## Missed-winner audit (827 cases logged; 153 new today)
-- APLLTD: +31.6% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
-- NAVINFLUOR: +25.7% vs Nifty 500 since 2026-10-30 — material signal logged but not escalated
-- ASAHIINDIA: +30.5% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
-- SUBEXLTD: +29.5% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
-- VRLLOG: +29.7% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
-- ICIL: +50.6% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
-- DIVISLAB: +27.3% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
-- SPORTKING: +42.2% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
-- TVSSCS: +23.0% vs Nifty 500 since 2026-10-30 — material signal logged but not escalated
-- SAILIFE: +20.5% vs Nifty 500 since 2026-10-30 — no deterministic signal before the move
+## Missed-winner audit (947 cases logged; 120 new today)
+- APLLTD: +29.0% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- AARTIPHARM: +20.5% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- ASAHIINDIA: +24.4% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- SUBEXLTD: +25.0% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- ICIL: +47.8% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- DIVISLAB: +27.5% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- NAVINFLUOR: +28.3% vs Nifty 500 since 2026-11-02 — material signal logged but not escalated
+- SPORTKING: +44.1% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- MCX: +25.3% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+- SYNCOMF: +39.4% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
 
 ## Cash
 Your confirmed cash ₹30,000 · confirmed holdings: none · starter ₹2,500, build +₹3,000, core to ₹10,000; at most 4 open starters and 2 new a month.
