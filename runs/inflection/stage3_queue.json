@@ -1,47 +1,47 @@
 [
  {
-  "symbol": "VEDL",
-  "trigger": "first review",
-  "dossier": "runs/inflection/dossiers/VEDL.md",
-  "price": 239.25,
-  "discovery_d": 1.3,
-  "fast_lane": false,
-  "stage2_score": 100.4
+  "symbol": "CCL",
+  "trigger": "fast lane: fast_lane",
+  "dossier": "runs/inflection/dossiers/CCL.md",
+  "price": 981.4,
+  "discovery_d": 5.8,
+  "fast_lane": true,
+  "stage2_score": 172.3
  },
  {
-  "symbol": "ROTO",
-  "trigger": "first review",
-  "dossier": "runs/inflection/dossiers/ROTO.md",
-  "price": 70.35,
-  "discovery_d": 15.0,
-  "fast_lane": false,
-  "stage2_score": 99.6
+  "symbol": "EMCURE",
+  "trigger": "fast lane: fast_lane",
+  "dossier": "runs/inflection/dossiers/EMCURE.md",
+  "price": 2210.6,
+  "discovery_d": 6.1,
+  "fast_lane": true,
+  "stage2_score": 164.7
  },
  {
-  "symbol": "TTKPRESTIG",
-  "trigger": "first review",
-  "dossier": "runs/inflection/dossiers/TTKPRESTIG.md",
-  "price": 517.15,
-  "discovery_d": 14.7,
-  "fast_lane": false,
-  "stage2_score": 99.6
+  "symbol": "KSHINTL",
+  "trigger": "fast lane: fast_lane,discovery,discovery_jump",
+  "dossier": "runs/inflection/dossiers/KSHINTL.md",
+  "price": 1107.9,
+  "discovery_d": 30.1,
+  "fast_lane": true,
+  "stage2_score": 157.3
  },
  {
-  "symbol": "APLLTD",
-  "trigger": "first review",
-  "dossier": "runs/inflection/dossiers/APLLTD.md",
-  "price": 1035.7,
-  "discovery_d": 14.0,
-  "fast_lane": false,
-  "stage2_score": 99.5
+  "symbol": "DIACABS",
+  "trigger": "fast lane: fast_lane,discovery,discovery_jump",
+  "dossier": "runs/inflection/dossiers/DIACABS.md",
+  "price": 381.95,
+  "discovery_d": 40.0,
+  "fast_lane": true,
+  "stage2_score": 156.9
  },
  {
-  "symbol": "AKUMS",
-  "trigger": "first review",
-  "dossier": "runs/inflection/dossiers/AKUMS.md",
-  "price": 818.3,
-  "discovery_d": 2.5,
-  "fast_lane": false,
-  "stage2_score": 98.8
+  "symbol": "GLENMARK",
+  "trigger": "fast lane: fast_lane",
+  "dossier": "runs/inflection/dossiers/GLENMARK.md",
+  "price": 3015.6,
+  "discovery_d": 5.2,
+  "fast_lane": true,
+  "stage2_score": 145.0
  }
 ]

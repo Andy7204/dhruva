@@ -1,13 +1,13 @@
-# Dhruva inflection report — 2026-12-03
+# Dhruva inflection report — 2026-12-04
 
 Paper research, not investment advice. The model portfolio is paper; your holdings change only after you confirm a trade.
 
 ## Fast lane (material filings this week)
+- KSHINTL 2026-12-03: Bagging/Receiving of orders/contracts — order ≈29% of annual revenue (after firmness haircut); global Tier-1/hyperscale customer (price ₹1020.0)
 - DIACABS 2026-12-02: Bagging/Receiving of orders/contracts — order ≈27% of annual revenue (after firmness haircut) (price ₹346.70001220703125)
+- EMCURE 2026-12-04: Credit Rating- Revision — credit rating upgrade (price ₹2210.60009765625)
+- CCL 2026-12-02: Credit Rating- Revision — credit rating upgrade (price ₹928.7999877929688)
 - GLENMARK 2026-12-02: Credit Rating- Revision — credit rating upgrade (price ₹2912.39990234375)
-- NYKAA 2026-12-01: Credit Rating — credit rating upgrade (price ₹359.0)
-- HEROMOTOCO 2026-12-01: Credit Rating- Revision — credit rating upgrade (price ₹5450.0)
-- BPCL 2026-11-28: Capacity addition — capex ≥30% of market cap (price ₹308.54998779296875)
 
 ## State changes today
 | Company | From | To | Paper amount | Price | Reason |
@@ -71,35 +71,35 @@ Paper research, not investment advice. The model portfolio is paper; your holdin
 | KECL | 16 | — | 11.0 | -22.9 | YELLOW | RESEARCH | 2026-10-22 |
 
 ## Stage 2 finalists (quantitative; the Stage 3 queue picks from here)
-- VEDL (Metals & Mining): discovery 1.3, confirmation 92.2, source confirmation
-- ROTO (Unclassified): discovery 15.0, confirmation 92.8, source confirmation
-- TTKPRESTIG (Consumer Durables): discovery 14.7, confirmation 95.0, source confirmation,discovery_jump
-- APLLTD (Unclassified): discovery 14.0, confirmation 92.7, source confirmation
-- AKUMS (Healthcare): discovery 2.5, confirmation 92.0, source confirmation
-- JARO (Unclassified): discovery 14.8, confirmation 91.5, source confirmation,discovery_jump
-- NEWGEN (Information Technology): discovery 13.3, confirmation 91.7, source confirmation,discovery_jump
-- HINDZINC (Metals & Mining): discovery 1.7, confirmation 89.8, source confirmation
-- GANDHAR (Unclassified): discovery 0.4, confirmation 90.9, source confirmation
-- SANOFI (Unclassified): discovery 11.8, confirmation 90.9, source confirmation,discovery_jump
+- CCL (Fast Moving Consumer Goods): discovery 5.8, confirmation 68.8, source fast_lane
+- EMCURE (Healthcare): discovery 6.1, confirmation 57.9, source fast_lane
+- KSHINTL (Unclassified): discovery 30.1, confirmation 50.5, source fast_lane,discovery,discovery_jump
+- DIACABS (Capital Goods): discovery 40.0, confirmation 51.9, source fast_lane,discovery,discovery_jump
+- GLENMARK (Healthcare): discovery 5.2, confirmation 38.2, source fast_lane
+- SAKAR (Unclassified): discovery 3.7, confirmation 84.2, source confirmation
+- NEWGEN (Information Technology): discovery 13.3, confirmation 84.4, source confirmation,discovery_jump
+- PILANIINVS (Unclassified): discovery 25.0, confirmation 84.0, source confirmation,discovery_jump
+- NITINSPIN (Unclassified): discovery 11.9, confirmation 83.0, source confirmation
+- NSIL (Unclassified): discovery 5.0, confirmation 83.0, source confirmation
 
 ## Stage 3 queue (underwritten in Claude Code sessions)
-- VEDL: first review
-- ROTO: first review
-- TTKPRESTIG: first review
-- APLLTD: first review
-- AKUMS: first review
+- CCL: fast lane: fast_lane
+- EMCURE: fast lane: fast_lane
+- KSHINTL: fast lane: fast_lane,discovery,discovery_jump
+- DIACABS: fast lane: fast_lane,discovery,discovery_jump
+- GLENMARK: fast lane: fast_lane
 
-## Missed-winner audit (947 cases logged; 120 new today)
-- APLLTD: +29.0% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- AARTIPHARM: +20.5% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- ASAHIINDIA: +24.4% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- SUBEXLTD: +25.0% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- ICIL: +47.8% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- DIVISLAB: +27.5% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- NAVINFLUOR: +28.3% vs Nifty 500 since 2026-11-02 — material signal logged but not escalated
-- SPORTKING: +44.1% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- MCX: +25.3% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
-- SYNCOMF: +39.4% vs Nifty 500 since 2026-11-02 — no deterministic signal before the move
+## Missed-winner audit (1062 cases logged; 115 new today)
+- NAVINFLUOR: +25.4% vs Nifty 500 since 2026-11-03 — material signal logged but not escalated
+- DIVISLAB: +27.6% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- APLLTD: +28.7% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- SPORTKING: +36.6% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- AARTIPHARM: +21.7% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- SUBEXLTD: +24.8% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- KOPRAN: +22.4% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- ICIL: +46.0% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- FAZE3Q: +22.0% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
+- SYNCOMF: +57.1% vs Nifty 500 since 2026-11-03 — no deterministic signal before the move
 
 ## Cash
 Your confirmed cash ₹30,000 · confirmed holdings: none · starter ₹2,500, build +₹3,000, core to ₹10,000; at most 4 open starters and 2 new a month.

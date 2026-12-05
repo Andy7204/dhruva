@@ -581,3 +581,9 @@
 {"date": "2026-12-01", "desc": "Credit Rating- Revision", "logged_on": "2026-12-02", "price": 5450.0, "reasons": "credit rating upgrade", "symbol": "HEROMOTOCO"}
 {"date": "2026-11-24", "desc": "Bagging/Receiving of orders/contracts", "logged_on": "2026-12-02", "price": 205.16000366210938, "reasons": "order \u224826% of annual revenue (after firmness haircut)", "symbol": "AFFORDABLE"}
 {"date": "2026-10-20", "desc": "Credit Rating- Revision", "logged_on": "2026-12-02", "price": 371.04998779296875, "reasons": "credit rating upgrade", "symbol": "KARAMTARA"}
+{"date": "2026-12-04", "desc": "Credit Rating- Revision", "logged_on": "2026-12-04", "price": 2210.60009765625, "reasons": "credit rating upgrade", "symbol": "EMCURE"}
+{"date": "2026-12-04", "desc": "Credit Rating- Revision", "logged_on": "2026-12-04", "price": 469.79998779296875, "reasons": "credit rating upgrade", "symbol": "LCL"}
+{"date": "2026-12-04", "desc": "Credit Rating- Revision", "logged_on": "2026-12-04", "price": 2210.60009765625, "reasons": "credit rating upgrade", "symbol": "EMCURE"}
+{"date": "2026-12-03", "desc": "Bagging/Receiving of orders/contracts", "logged_on": "2026-12-04", "price": 1020.0, "reasons": "order \u224829% of annual revenue (after firmness haircut); global Tier-1/hyperscale customer", "symbol": "KSHINTL"}
+{"date": "2026-12-02", "desc": "Credit Rating- Revision", "logged_on": "2026-12-04", "price": 928.7999877929688, "reasons": "credit rating upgrade", "symbol": "CCL"}
+{"date": "2026-08-10", "desc": "Capacity addition", "logged_on": "2026-12-04", "price": 80.68000030517578, "reasons": "capex \u226530% of market cap", "symbol": "MANAKSTEEL"}

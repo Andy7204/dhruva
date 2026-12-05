@@ -1,13 +1,13 @@
 # GLENMARK — Glenmark Pharmaceuticals Limited (Healthcare)
-Evidence dossier generated 2026-12-02 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-04 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 38.2 · Stage 2 score 145.0 · score 20 sessions ago 84.6 · 60 sessions ago 84.6
-Price ₹2912.40 · 12-month return 49.8% · -0.1% from 52-week high · RS rank 85.5 · stage-2 trend True · turnover ₹258.72 cr/day
+Stage 1 score 38.2 · Stage 2 score 145.0 · score 20 sessions ago 78.3 · 60 sessions ago 84.6
+Price ₹3015.60 · 12-month return 55.3% · 0.0% from 52-week high · RS rank 87.3 · stage-2 trend True · turnover ₹257.67 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY -30.8% · QoQ % (previous QoQ 4.6%) · quarters of sequential growth in last 4: 2
 EBITDA YoY -63.4% · EBITDA margin 20.8% (change -18.5 pts) · incremental EBITDA margin %
-PAT YoY -56.8% · PAT margin 6.3% · EPS YoY -56.8% · turnaround False
+PAT YoY -56.8% · PAT margin 6.3% · EPS YoY % · turnaround False
 One-off share of EBITDA 0.3% · unusual items share of PBT 83.9% · tax rate 22.0%
 
 ## Cash flow and balance sheet (latest fiscal year)
@@ -15,7 +15,7 @@ CFO/PAT 2.53 · class: healthy · receivables growth 48.5% vs revenue 27.1% · i
 Net debt/EBITDA 0.19 · interest cover 13.6 · dilution 0.0% · ROE 13.0% · EBITDA/invested capital 26.3%
 
 ## Valuation
-Market cap ₹82195 cr · TTM P/E 56.6 · PEG  · EV/EBITDA 29.9 · EPS growth minus 12-month price return -106.6 pts
+Market cap ₹85108 cr · TTM P/E  · PEG  · EV/EBITDA 30.9 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
 67 peers · 63% growing revenue >20% · 45% expanding EBITDA margin · median revenue YoY 24.6%
@@ -42,7 +42,7 @@ Flags: none
 - 2026-11-05 · Press Release · Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated November 05, 2026, titled "Press Release for Q2 FY'27". · https://nsearchives.nseindia.in/corporate/GLENMARK_05112026171553_PR_MDA_05112026.pdf
 - 2026-11-05 · Outcome of Board Meeting · Glenmark Pharmaceuticals Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026. · https://nsearchives.nseindia.in/corporate/GLENMARK_05112026170258_SEInitmationresults.pdf
 - 2026-11-04 · Press Release · Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated November 04, 2026, titled "Ichnos Glenmark Innovation (IGI) to Present Updated Clinical Data for ISB 2001 (AB · https://nsearchives.nseindia.in/corporate/GLENMARK_04112026193501_SEPressRelease04112026.pdf
-- 2026-10-23 · Analysts/Institutional Investor Meet/Con. Call Updates · Glenmark Pharmaceuticals Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/GLENMARK_23102026171432_Intimation_Earnings_Call_Signed.pdf
+- 2026-10-23 · Analysts/Institutional Investor Meet/Con. Call Updates · Glenmark Pharmaceuticals Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.com/corporate/GLENMARK_23102026171432_Intimation_Earnings_Call_Signed.pdf
 - 2026-10-06 · Press Release · Glenmark Pharmaceuticals Limited has informed the Exchange regarding a press release dated October 06, 2026, titled "Glenmark Therapeutics Inc., USA launches Pump Packs for Adapalene Gel USP, 0.1% (OT · https://nsearchives.nseindia.com/corporate/GLENMARK_06102026083500_SEIntimation_06102026.pdf
 
 Not available from free data: consensus estimates and revisions, order-book size, capacity and utilization, promoter pledges. Stage 3 must source these from filings, presentations and credible reports, or mark them unknown.

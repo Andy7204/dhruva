@@ -1,4 +1,4 @@
-# GLENMARK — source filing text (extracted 2026-12-02 from NSE PDFs; first 8000 characters each)
+# GLENMARK — source filing text (extracted 2026-12-04 from NSE PDFs; first 8000 characters each)
 
 ## 2026-12-02 · Credit Rating- Revision
 Source: https://nsearchives.nseindia.in/corporate/GLENMARK_02122026133019_NSE_BSE_Credit_Rating_Signed.pdf

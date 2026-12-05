@@ -1,4 +1,4 @@
-# DIACABS — source filing text (extracted 2026-12-02 from NSE PDFs; first 8000 characters each)
+# DIACABS — source filing text (extracted 2026-12-04 from NSE PDFs; first 8000 characters each)
 
 ## 2026-12-02 · Bagging/Receiving of orders/contracts
 Source: https://nsearchives.nseindia.in/corporate/DIACABS_02122026134334_cover.pdf
