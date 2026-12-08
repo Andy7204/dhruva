@@ -1,6 +1,6 @@
 {
  "A": {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "cash_weight": 0.0,
   "costs": 2694.61,
   "label": "A \u00b7 Midcap Momentum 50 + gold",
@@ -9,20 +9,20 @@
    "GOLD": 0.3,
    "MIDMOM50": 0.7
   },
-  "liquidation_value": 993741.56,
-  "nav": 993741.56,
-  "next_review_in": 208,
+  "liquidation_value": 1004426.53,
+  "nav": 1006502.57,
+  "next_review_in": 207,
   "pending_target": null,
   "strategy": "Midcap Momentum 50 70% + Gold 30%, yearly",
   "tax_paid": 0.0,
   "trades": 2,
   "weights": {
-   "GOLD": 0.2523,
-   "MIDMOM50": 0.7477
+   "GOLD": 0.2577,
+   "MIDMOM50": 0.7423
   }
  },
  "B": {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "cash_weight": -0.0,
   "costs": 2193.42,
   "label": "B \u00b7 Momentum 30 + gold + Nasdaq-100",
@@ -32,21 +32,21 @@
    "MOM30": 0.6,
    "NDX": 0.2
   },
-  "liquidation_value": 966808.39,
-  "nav": 966808.39,
-  "next_review_in": 208,
+  "liquidation_value": 972746.2,
+  "nav": 972746.2,
+  "next_review_in": 207,
   "pending_target": null,
   "strategy": "Momentum 30 60% + Gold 20% + Nasdaq-100 20%, yearly",
   "tax_paid": 0.0,
   "trades": 3,
   "weights": {
-   "GOLD": 0.1745,
-   "MOM30": 0.6475,
-   "NDX": 0.1781
+   "GOLD": 0.1794,
+   "MOM30": 0.6473,
+   "NDX": 0.1733
   }
  },
  "C": {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "cash_weight": -0.0,
   "costs": 9304.04,
   "label": "C \u00b7 Accelerating dual momentum (aggressive)",
@@ -54,9 +54,9 @@
   "last_target": {
    "MIDMOM50": 1.0
   },
-  "liquidation_value": 899280.02,
-  "nav": 899280.02,
-  "next_review_in": 19,
+  "liquidation_value": 904259.38,
+  "nav": 904259.38,
+  "next_review_in": 18,
   "pending_target": null,
   "strategy": "Accelerating dual momentum (Mom30, Midcap Mom50, Nasdaq-100, gold)",
   "tax_paid": 0.0,
@@ -66,7 +66,7 @@
   }
  },
  "N50": {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "cash_weight": -0.0,
   "costs": 999.0,
   "label": "Nifty 50 buy and hold (benchmark)",
@@ -74,8 +74,8 @@
   "last_target": {
    "N50": 1.0
   },
-  "liquidation_value": 1115284.31,
-  "nav": 1145845.75,
+  "liquidation_value": 1123132.18,
+  "nav": 1155755.2,
   "next_review_in": null,
   "pending_target": null,
   "strategy": "Nifty 50 buy and hold (benchmark)",
