@@ -1,8 +1,8 @@
 # EMCURE — Emcure Pharmaceuticals Limited (Healthcare)
-Evidence dossier generated 2026-12-04 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 57.9 · Stage 2 score 164.7 · score 20 sessions ago 62.7 · 60 sessions ago 63.1
-Price ₹2210.60 · 12-month return 54.1% · -6.4% from 52-week high · RS rank 86.5 · stage-2 trend True · turnover ₹152.99 cr/day
+Stage 1 score 58.0 · Stage 2 score 164.8 · score 20 sessions ago 64.2 · 60 sessions ago 63.1
+Price ₹2199.00 · 12-month return 56.7% · -6.9% from 52-week high · RS rank 84.7 · stage-2 trend True · turnover ₹151.17 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 24.3% · QoQ % (previous QoQ 4.5%) · quarters of sequential growth in last 4: 4
@@ -15,7 +15,7 @@ CFO/PAT 1.02 · class: healthy · receivables growth 28.0% vs revenue 16.8% · i
 Net debt/EBITDA 0.60 · interest cover 16.2 · dilution 0.1% · ROE 18.7% · EBITDA/invested capital 29.7%
 
 ## Valuation
-Market cap ₹41937 cr · TTM P/E  · PEG  · EV/EBITDA 23.6 · EPS growth minus 12-month price return  pts
+Market cap ₹41717 cr · TTM P/E  · PEG  · EV/EBITDA 23.4 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
 67 peers · 63% growing revenue >20% · 45% expanding EBITDA margin · median revenue YoY 24.6%

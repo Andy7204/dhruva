@@ -1,4 +1,4 @@
-# KSHINTL — source filing text (extracted 2026-12-04 from NSE PDFs; first 8000 characters each)
+# KSHINTL — source filing text (extracted 2026-12-09 from NSE PDFs; first 8000 characters each)
 
 ## 2026-12-03 · Bagging/Receiving of orders/contracts
 Source: https://nsearchives.nseindia.in/corporate/INTERNATIONAL_03122026161228_KSHIntimationofSuppyAgreementwithVTC_03122026signed.pdf

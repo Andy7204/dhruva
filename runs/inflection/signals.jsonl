@@ -587,3 +587,6 @@
 {"date": "2026-12-03", "desc": "Bagging/Receiving of orders/contracts", "logged_on": "2026-12-04", "price": 1020.0, "reasons": "order \u224829% of annual revenue (after firmness haircut); global Tier-1/hyperscale customer", "symbol": "KSHINTL"}
 {"date": "2026-12-02", "desc": "Credit Rating- Revision", "logged_on": "2026-12-04", "price": 928.7999877929688, "reasons": "credit rating upgrade", "symbol": "CCL"}
 {"date": "2026-08-10", "desc": "Capacity addition", "logged_on": "2026-12-04", "price": 80.68000030517578, "reasons": "capex \u226530% of market cap", "symbol": "MANAKSTEEL"}
+{"date": "2026-12-09", "desc": "Credit Rating- Revision", "logged_on": "2026-12-09", "price": 81.54000091552734, "reasons": "credit rating upgrade", "symbol": "LLOYDSENGG"}
+{"date": "2026-12-08", "desc": "Preferential issue", "logged_on": "2026-12-09", "price": 647.0, "reasons": "promoter puts in 12.51% of market cap at 100% of market price", "symbol": "UPL"}
+{"date": "2026-12-07", "desc": "Credit Rating", "logged_on": "2026-12-09", "price": 4146.89990234375, "reasons": "credit rating upgrade", "symbol": "CENTUM"}

@@ -1,8 +1,8 @@
 # NITINSPIN — Nitin Spinners Limited (Unclassified)
-Evidence dossier generated 2026-12-04 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 83.0 · Stage 2 score 89.8 · score 20 sessions ago 74.1 · 60 sessions ago 
-Price ₹736.20 · 12-month return 123.7% · -1.5% from 52-week high · RS rank 93.5 · stage-2 trend True · turnover ₹10.39 cr/day
+Price ₹737.70 · 12-month return 129.8% · -1.4% from 52-week high · RS rank 93.4 · stage-2 trend True · turnover ₹9.98 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 29.6% · QoQ % (previous QoQ 1.8%) · quarters of sequential growth in last 4: 4
@@ -15,10 +15,10 @@ CFO/PAT 2.31 · class: healthy · receivables growth 0.5% vs revenue -2.8% · in
 Net debt/EBITDA 2.49 · interest cover 8.8 · dilution 0.0% · ROE 12.1% · EBITDA/invested capital 17.4%
 
 ## Valuation
-Market cap ₹4139 cr · TTM P/E  · PEG  · EV/EBITDA 11.7 · EPS growth minus 12-month price return  pts
+Market cap ₹4147 cr · TTM P/E  · PEG  · EV/EBITDA 11.7 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
-702 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
+674 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
 
 Discovery score 11.9 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 0.0 pts, turnaround False) · fast lane: False · source: confirmation
 
@@ -31,9 +31,9 @@ Flags: none
 ## Recent relevant NSE filings (newest first)
 - 2026-12-01 · Commencement of commercial production/operations · Nitin Spinners Limited has informed the Exchange about Commencement of commercial production/operations · https://nsearchives.nseindia.in/corporate/NITINSPIN_01122026143542_INTIMATION.pdf
 - 2026-11-06 · Analysts/Institutional Investor Meet/Con. Call Updates · Nitin Spinners Limited has informed the Exchange about Transcript · https://nsearchives.nseindia.in/corporate/NITINSPIN_06112026141957_Transcript_of_Earning_Call_on_Q2_FY_27_Results.pdf
-- 2026-10-31 · Investor Presentation · Nitin Spinners Limited has informed the Exchange about Investor Presentation · https://nsearchives.nseindia.com/corporate/NITINSPIN_31102026154154_INVESTORS_PRESENTATION.pdf
-- 2026-10-31 · Outcome of Board Meeting · Nitin Spinners Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026. · https://nsearchives.nseindia.com/corporate/NITINSPIN_31102026142230_RESULTS.pdf
-- 2026-10-26 · Analysts/Institutional Investor Meet/Con. Call Updates · Nitin Spinners Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.com/corporate/NITINSPIN_26102026145531_INTIMATION.pdf
+- 2026-10-31 · Investor Presentation · Nitin Spinners Limited has informed the Exchange about Investor Presentation · https://nsearchives.nseindia.in/corporate/NITINSPIN_31102026154154_INVESTORS_PRESENTATION.pdf
+- 2026-10-31 · Outcome of Board Meeting · Nitin Spinners Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026. · https://nsearchives.nseindia.in/corporate/NITINSPIN_31102026142230_RESULTS.pdf
+- 2026-10-26 · Analysts/Institutional Investor Meet/Con. Call Updates · Nitin Spinners Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/NITINSPIN_26102026145531_INTIMATION.pdf
 - 2026-08-13 · Analysts/Institutional Investor Meet/Con. Call Updates · Nitin Spinners Limited has informed the Exchange about Transcript · https://nsearchives.nseindia.com/corporate/NITINSPIN_13082026164947_Transcript_of_Earning_Call_On_Q1_FY_26_Results.pdf
 - 2026-08-11 · Analysts/Institutional Investor Meet/Con. Call Updates · Nitin Spinners Limited has informed the Exchange about Link of Recording · https://nsearchives.nseindia.com/corporate/NITINSPIN_11082026102451_AUDIO.pdf
 - 2026-08-08 · Analysts/Institutional Investor Meet/Con. Call Updates · Nitin Spinners Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.com/corporate/NITINSPIN_08082026170040_INTIMATION.pdf

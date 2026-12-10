@@ -1,8 +1,8 @@
 # KSHINTL — KSH International Limited (Unclassified)
-Evidence dossier generated 2026-12-04 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 50.5 · Stage 2 score 157.3 · score 20 sessions ago 54.3 · 60 sessions ago 
-Price ₹1107.90 · 12-month return 212.1% · -5.9% from 52-week high · RS rank 98.4 · stage-2 trend True · turnover ₹83.90 cr/day
+Price ₹1109.30 · 12-month return 212.5% · -5.7% from 52-week high · RS rank 97.5 · stage-2 trend True · turnover ₹80.40 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 85.3% · QoQ % (previous QoQ 14.3%) · quarters of sequential growth in last 4: 4
@@ -15,10 +15,10 @@ CFO/PAT -0.59 · class: C/D weak: negative operating cash flow · receivables gr
 Net debt/EBITDA 1.16 · interest cover 4.0 · dilution 0.0% · ROE 13.6% · EBITDA/invested capital 18.7%
 
 ## Valuation
-Market cap ₹7507 cr · TTM P/E  · PEG  · EV/EBITDA 36.9 · EPS growth minus 12-month price return  pts
+Market cap ₹7516 cr · TTM P/E  · PEG  · EV/EBITDA 37.0 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
-702 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
+674 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
 
 Discovery score 30.1 (order intensity 180d 0.28, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 0.4 pts, turnaround False) · fast lane: True · source: fast_lane,discovery,discovery_jump
 
@@ -39,7 +39,7 @@ Flags: PAT up while CFO down; inventory growing much faster than revenue
 - 2026-11-04 · Capacity addition · KSH International Limited has informed the Exchange about Capacity addition · https://nsearchives.nseindia.in/corporate/INTERNATIONAL_04112026194229_KSHIntimationofCapacityExpansion_04112026FinalSigned.pdf
 - 2026-11-04 · Press Release · KSH International Limited has informed the Exchange regarding a press release dated November 04, 2026, titled "KSH International Limited Announces Q2/H1 FY2027 Results". · https://nsearchives.nseindia.in/corporate/INTERNATIONAL_04112026193449_KSHIntimation_Q2UFRPressRelease04112026Signed.pdf
 - 2026-11-04 · Outcome of Board Meeting · KSH International Limited has submitted to the Exchange, Outcome of the Board Meeting. · https://nsearchives.nseindia.in/corporate/INTERNATIONAL_04112026191648_KSH_BM_Outcome_04112026Signed.pdf
-- 2026-10-21 · Analysts/Institutional Investor Meet/Con. Call Updates · KSH International Limited has informed the Exchange regarding Earnings Conference Call to discuss unaudited financial results for the quarter and six months period ended September 30, 2026. · https://nsearchives.nseindia.com/corporate/INTERNATIONAL_21102026152413_KSH_Intimation_of_Earnings_Call_signed.pdf
+- 2026-10-21 · Analysts/Institutional Investor Meet/Con. Call Updates · KSH International Limited has informed the Exchange regarding Earnings Conference Call to discuss unaudited financial results for the quarter and six months period ended September 30, 2026. · https://nsearchives.nseindia.in/corporate/INTERNATIONAL_21102026152413_KSH_Intimation_of_Earnings_Call_signed.pdf
 - 2026-10-01 · Outcome of Board Meeting · KSH International Limited has informed the Exchange regarding Outcome of Board Meeting held on October 01, 2026. · https://nsearchives.nseindia.com/corporate/INTERNATIONAL_01102026172753_KSHOutcomeofBM01102026.pdf
 - 2026-09-19 · Analysts/Institutional Investor Meet/Con. Call Updates · KSH International Limited has informed the Exchange, schedule of multiple meetings with Analysts and Investors. · https://nsearchives.nseindia.com/corporate/INTERNATIONAL_19092026145231_KSHIntimationofInvestorMeet24092026signed.pdf
 - 2026-09-05 · Outcome of Board Meeting · KSH International Limited has informed the Exchange regarding Outcome of Board Meeting held on September 05, 2026, where the Board has approved request for re-classification of KSH Distriparks Private · https://nsearchives.nseindia.com/corporate/INTERNATIONAL_05092026123807_KSHReclassification_2026Sep05_outcome_Signed.pdf

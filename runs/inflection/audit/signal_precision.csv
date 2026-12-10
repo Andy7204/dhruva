@@ -1,7 +1,7 @@
 type,firings,mean_excess_20d,mean_excess_60d,mean_excess_120d,hit_rate_20d,hit_rate_60d,hit_rate_120d
 capacity,1,45.3,-1.2,,100.0,0.0,
 capex,10,7.24,19.0,-0.83,50.0,40.0,20.0
-credit rating upgrade,388,0.85,4.77,10.97,44.6,36.6,9.8
+credit rating upgrade,388,0.78,4.73,10.89,44.3,39.9,10.6
 global Tier-,13,10.05,11.98,43.1,53.8,46.2,7.7
-order,112,3.71,4.08,10.84,50.9,26.8,9.8
-promoter puts in,19,1.52,2.29,40.47,47.4,42.1,31.6
+order,112,3.61,4.95,10.84,50.9,28.6,9.8
+promoter puts in,20,1.52,2.29,40.47,45.0,40.0,30.0

@@ -1,50 +1,50 @@
 {
- "session": "2026-12-04",
+ "session": "2026-12-09",
  "queue": [
   {
-   "symbol": "CCL",
-   "trigger": "fast lane: fast_lane",
-   "dossier": "runs/inflection/dossiers/CCL.md",
-   "price": 981.4,
-   "discovery_d": 5.8,
+   "symbol": "UPL",
+   "trigger": "fast lane: fast_lane,discovery,discovery_jump",
+   "dossier": "runs/inflection/dossiers/UPL.md",
+   "price": 551.8,
+   "discovery_d": 39.5,
    "fast_lane": true,
-   "stage2_score": 172.3
+   "stage2_score": 176.9
   },
   {
    "symbol": "EMCURE",
    "trigger": "fast lane: fast_lane",
    "dossier": "runs/inflection/dossiers/EMCURE.md",
-   "price": 2210.6,
+   "price": 2199.0,
    "discovery_d": 6.1,
    "fast_lane": true,
-   "stage2_score": 164.7
+   "stage2_score": 164.8
+  },
+  {
+   "symbol": "CENTUM",
+   "trigger": "fast lane: fast_lane,discovery,discovery_jump",
+   "dossier": "runs/inflection/dossiers/CENTUM.md",
+   "price": 4424.1,
+   "discovery_d": 30.0,
+   "fast_lane": true,
+   "stage2_score": 163.4
   },
   {
    "symbol": "KSHINTL",
    "trigger": "fast lane: fast_lane,discovery,discovery_jump",
    "dossier": "runs/inflection/dossiers/KSHINTL.md",
-   "price": 1107.9,
+   "price": 1109.3,
    "discovery_d": 30.1,
    "fast_lane": true,
    "stage2_score": 157.3
   },
   {
-   "symbol": "DIACABS",
-   "trigger": "fast lane: fast_lane,discovery,discovery_jump",
-   "dossier": "runs/inflection/dossiers/DIACABS.md",
-   "price": 381.95,
-   "discovery_d": 40.0,
-   "fast_lane": true,
-   "stage2_score": 156.9
-  },
-  {
-   "symbol": "GLENMARK",
+   "symbol": "LLOYDSENGG",
    "trigger": "fast lane: fast_lane",
-   "dossier": "runs/inflection/dossiers/GLENMARK.md",
-   "price": 3015.6,
-   "discovery_d": 5.2,
+   "dossier": "runs/inflection/dossiers/LLOYDSENGG.md",
+   "price": 81.54,
+   "discovery_d": 6.9,
    "fast_lane": true,
-   "stage2_score": 145.0
+   "stage2_score": 141.9
   }
  ],
  "reviewed": [],

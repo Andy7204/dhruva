@@ -1,4 +1,4 @@
-# EMCURE — source filing text (extracted 2026-12-04 from NSE PDFs; first 8000 characters each)
+# EMCURE — source filing text (extracted 2026-12-09 from NSE PDFs; first 8000 characters each)
 
 ## 2026-12-04 · Credit Rating- Revision
 Source: https://nsearchives.nseindia.in/corporate/EMCURE_04122026182255_EPLCreditsRatingWithdrawalCRISILEncl.pdf
