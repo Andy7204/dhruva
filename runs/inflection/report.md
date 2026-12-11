@@ -1,10 +1,10 @@
-# Dhruva inflection report — 2026-12-09
+# Dhruva inflection report — 2026-12-10
 
 Paper research, not investment advice. The model portfolio is paper; your holdings change only after you confirm a trade.
 
 ## Fast lane (material filings this week)
 - UPL 2026-12-08: Preferential issue — promoter puts in 12.51% of market cap at 100% of market price (price ₹647.0)
-- KSHINTL 2026-12-03: Bagging/Receiving of orders/contracts — order ≈29% of annual revenue (after firmness haircut); global Tier-1/hyperscale customer (price ₹1020.0)
+- ARVINDFASN 2026-12-10: Credit Rating — credit rating upgrade (price ₹351.75)
 - LLOYDSENGG 2026-12-09: Credit Rating- Revision — credit rating upgrade (price ₹81.54000091552734)
 - CENTUM 2026-12-07: Credit Rating — credit rating upgrade (price ₹4146.89990234375)
 - EMCURE 2026-12-04: Credit Rating- Revision — credit rating upgrade (price ₹2210.60009765625)
@@ -72,34 +72,34 @@ Paper research, not investment advice. The model portfolio is paper; your holdin
 
 ## Stage 2 finalists (quantitative; the Stage 3 queue picks from here)
 - UPL (Chemicals): discovery 39.5, confirmation 70.8, source fast_lane,discovery,discovery_jump
-- EMCURE (Healthcare): discovery 6.1, confirmation 58.0, source fast_lane
+- ARVINDFASN (Consumer Services): discovery 10.0, confirmation 59.8, source fast_lane,discovery_jump
+- EMCURE (Healthcare): discovery 6.1, confirmation 57.9, source fast_lane
 - CENTUM (Capital Goods): discovery 30.0, confirmation 58.4, source fast_lane,discovery,discovery_jump
-- KSHINTL (Unclassified): discovery 30.1, confirmation 50.5, source fast_lane,discovery,discovery_jump
 - LLOYDSENGG (Capital Goods): discovery 6.9, confirmation 36.9, source fast_lane
 - SAKAR (Unclassified): discovery 3.7, confirmation 84.2, source confirmation
-- NEWGEN (Information Technology): discovery 13.3, confirmation 84.3, source confirmation,discovery_jump
+- NEWGEN (Information Technology): discovery 13.3, confirmation 84.4, source confirmation,discovery_jump
 - NITINSPIN (Unclassified): discovery 11.9, confirmation 83.0, source confirmation
 - NAVINFLUOR (Chemicals): discovery 7.2, confirmation 82.5, source confirmation
 - NGLFINE (Unclassified): discovery 7.3, confirmation 81.7, source confirmation
 
 ## Stage 3 queue (underwritten in Claude Code sessions)
 - UPL: fast lane: fast_lane,discovery,discovery_jump
+- ARVINDFASN: fast lane: fast_lane,discovery_jump
 - EMCURE: fast lane: fast_lane
 - CENTUM: fast lane: fast_lane,discovery,discovery_jump
-- KSHINTL: fast lane: fast_lane,discovery,discovery_jump
 - LLOYDSENGG: fast lane: fast_lane
 
-## Missed-winner audit (1163 cases logged; 101 new today)
-- NAVINFLUOR: +27.7% vs Nifty 500 since 2026-11-06 — material signal logged but not escalated
-- DIVISLAB: +22.4% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
-- AKUMS: +22.7% vs Nifty 500 since 2026-11-06 — material signal logged but not escalated
-- SPORTKING: +27.4% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
-- SUBEXLTD: +26.4% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
-- ICIL: +42.4% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
-- QPOWER: +27.4% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
-- SYNCOMF: +40.1% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
-- GESHIP: +20.8% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
-- CUPID: +38.5% vs Nifty 500 since 2026-11-06 — no deterministic signal before the move
+## Missed-winner audit (1246 cases logged; 83 new today)
+- NAVINFLUOR: +25.6% vs Nifty 500 since 2026-11-09 — material signal logged but not escalated
+- SPORTKING: +24.2% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
+- AARTIPHARM: +26.4% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
+- SUBEXLTD: +20.3% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
+- ICIL: +34.7% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
+- SYNCOMF: +35.5% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
+- CUPID: +37.1% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
+- RACLGEAR: +31.8% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
+- BEML: +21.0% vs Nifty 500 since 2026-11-09 — material signal logged but not escalated
+- PANACHE: +24.1% vs Nifty 500 since 2026-11-09 — no deterministic signal before the move
 
 ## Cash
 Your confirmed cash ₹30,000 · confirmed holdings: none · starter ₹2,500, build +₹3,000, core to ₹10,000; at most 4 open starters and 2 new a month.

@@ -1,4 +1,4 @@
-# SAKAR — source filing text (extracted 2026-12-09 from NSE PDFs; first 8000 characters each)
+# SAKAR — source filing text (extracted 2026-12-10 from NSE PDFs; first 8000 characters each)
 
 ## 2026-11-28 · Analysts/Institutional Investor Meet/Con. Call Updates
 Source: https://nsearchives.nseindia.in/corporate/SAKAR_28112026164235_Intimation_SAKAR.pdf

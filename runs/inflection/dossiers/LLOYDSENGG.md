@@ -1,8 +1,8 @@
 # LLOYDSENGG — LLOYDS ENGINEERING WORKS LIMITED (Capital Goods)
-Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-10 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 36.9 · Stage 2 score 141.9 · score 20 sessions ago 58.8 · 60 sessions ago 48.0
-Price ₹81.54 · 12-month return 62.6% · -20.2% from 52-week high · RS rank 82.7 · stage-2 trend False · turnover ₹44.53 cr/day
+Stage 1 score 36.9 · Stage 2 score 141.9 · score 20 sessions ago 59.0 · 60 sessions ago 48.0
+Price ₹80.84 · 12-month return 53.6% · -20.9% from 52-week high · RS rank 82.3 · stage-2 trend False · turnover ₹42.75 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 87.4% · QoQ % (previous QoQ 6.5%) · quarters of sequential growth in last 4: 3
@@ -15,7 +15,7 @@ CFO/PAT -1.33 · class: C/D weak: negative operating cash flow · receivables gr
 Net debt/EBITDA 0.24 · interest cover 6.8 · dilution 14.6% · ROE 11.4% · EBITDA/invested capital 13.9%
 
 ## Valuation
-Market cap ₹12637 cr · TTM P/E  · PEG  · EV/EBITDA 53.4 · EPS growth minus 12-month price return  pts
+Market cap ₹12528 cr · TTM P/E  · PEG  · EV/EBITDA 52.9 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
 120 peers · 66% growing revenue >20% · 28% expanding EBITDA margin · median revenue YoY 32.0%

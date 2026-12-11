@@ -1,8 +1,8 @@
 # NITINSPIN — Nitin Spinners Limited (Unclassified)
-Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-10 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 83.0 · Stage 2 score 89.8 · score 20 sessions ago 74.1 · 60 sessions ago 
-Price ₹737.70 · 12-month return 129.8% · -1.4% from 52-week high · RS rank 93.4 · stage-2 trend True · turnover ₹9.98 cr/day
+Price ₹732.50 · 12-month return 127.7% · -2.1% from 52-week high · RS rank 93.9 · stage-2 trend True · turnover ₹10.01 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 29.6% · QoQ % (previous QoQ 1.8%) · quarters of sequential growth in last 4: 4
@@ -15,10 +15,10 @@ CFO/PAT 2.31 · class: healthy · receivables growth 0.5% vs revenue -2.8% · in
 Net debt/EBITDA 2.49 · interest cover 8.8 · dilution 0.0% · ROE 12.1% · EBITDA/invested capital 17.4%
 
 ## Valuation
-Market cap ₹4147 cr · TTM P/E  · PEG  · EV/EBITDA 11.7 · EPS growth minus 12-month price return  pts
+Market cap ₹4118 cr · TTM P/E  · PEG  · EV/EBITDA 11.6 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
-674 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
+666 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
 
 Discovery score 11.9 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 0.0 pts, turnaround False) · fast lane: False · source: confirmation
 

@@ -1,8 +1,8 @@
 # NAVINFLUOR — Navin Fluorine International Limited (Chemicals)
-Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-10 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 82.5 · Stage 2 score 88.6 · score 20 sessions ago 97.6 · 60 sessions ago 95.3
-Price ₹11508.00 · 12-month return 97.4% · 0.0% from 52-week high · RS rank 94.1 · stage-2 trend True · turnover ₹259.42 cr/day
+Price ₹11450.00 · 12-month return 98.6% · -0.5% from 52-week high · RS rank 94.0 · stage-2 trend True · turnover ₹240.07 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 64.2% · QoQ % (previous QoQ 11.4%) · quarters of sequential growth in last 4: 4
@@ -15,7 +15,7 @@ CFO/PAT 1.35 · class: healthy · receivables growth 29.1% vs revenue 40.0% · i
 Net debt/EBITDA 1.06 · interest cover 14.2 · dilution 3.3% · ROE 16.7% · EBITDA/invested capital 21.9%
 
 ## Valuation
-Market cap ₹59055 cr · TTM P/E  · PEG  · EV/EBITDA 52.9 · EPS growth minus 12-month price return  pts
+Market cap ₹58757 cr · TTM P/E  · PEG  · EV/EBITDA 52.6 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
 44 peers · 73% growing revenue >20% · 39% expanding EBITDA margin · median revenue YoY 27.9%

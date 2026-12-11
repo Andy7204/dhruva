@@ -1,4 +1,4 @@
-# NGLFINE — source filing text (extracted 2026-12-09 from NSE PDFs; first 8000 characters each)
+# NGLFINE — source filing text (extracted 2026-12-10 from NSE PDFs; first 8000 characters each)
 
 ## 2026-11-18 · Analysts/Institutional Investor Meet/Con. Call Updates
 Source: https://nsearchives.nseindia.in/corporate/NGL2022_18112026230116_Outcome_Investors_Transcript_Signed.pdf

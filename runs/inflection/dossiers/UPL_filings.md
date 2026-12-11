@@ -1,4 +1,4 @@
-# UPL — source filing text (extracted 2026-12-09 from NSE PDFs; first 8000 characters each)
+# UPL — source filing text (extracted 2026-12-10 from NSE PDFs; first 8000 characters each)
 
 ## 2026-12-08 · Analysts/Institutional Investor Meet/Con. Call Updates
 Source: https://nsearchives.nseindia.in/corporate/UPL_08122026184546_Audiorecording.pdf

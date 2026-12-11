@@ -1,8 +1,8 @@
 # NGLFINE — NGL Fine-Chem Limited (Unclassified)
-Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-10 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 81.7 · Stage 2 score 88.5 · score 20 sessions ago 83.5 · 60 sessions ago 
-Price ₹2956.10 · 12-month return 126.8% · -14.5% from 52-week high · RS rank 83.6 · stage-2 trend False · turnover ₹2.31 cr/day
+Stage 1 score 81.7 · Stage 2 score 88.5 · score 20 sessions ago 83.7 · 60 sessions ago 
+Price ₹2956.30 · 12-month return 127.5% · -14.5% from 52-week high · RS rank 84.8 · stage-2 trend False · turnover ₹2.36 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 32.0% · QoQ % (previous QoQ -6.8%) · quarters of sequential growth in last 4: 3
@@ -18,7 +18,7 @@ Net debt/EBITDA 1.37 · interest cover 25.1 · dilution 0.0% · ROE 14.6% · EBI
 Market cap ₹1826 cr · TTM P/E  · PEG  · EV/EBITDA 22.3 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
-674 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
+666 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
 
 Discovery score 7.3 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change 0.9 pts, turnaround False) · fast lane: False · source: confirmation
 

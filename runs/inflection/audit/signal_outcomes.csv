@@ -54,7 +54,6 @@ PNB,2026-09-18,Credit Rating,credit rating upgrade,7.2,,,credit rating upgrade
 ROSSTECH,2026-09-18,Preferential issue,promoter puts in 5.23% of market cap at 100% of market price,10.5,,,promoter puts in
 UNIONBANK,2026-09-18,Credit Rating,credit rating upgrade,5.6,,,credit rating upgrade
 KISSHT,2026-09-17,Preferential issue,promoter puts in 13.31% of market cap at 100% of market price,-1.2,,,promoter puts in
-GPTINFRA,2026-09-17,Bagging/Receiving of orders/contracts,order ≈38% of annual revenue (after firmness haircut),13.0,,,order
 CENTUM,2026-09-17,Credit Rating,credit rating upgrade,-4.9,,,credit rating upgrade
 PNGJL,2026-09-17,Credit Rating,credit rating upgrade,2.8,,,credit rating upgrade
 PNGJL,2026-09-17,Credit Rating,credit rating upgrade,2.8,,,credit rating upgrade
@@ -72,8 +71,8 @@ HFCL,2026-09-14,Capacity addition,capex ≥30% of market cap,18.9,,,capex
 RBLBANK,2026-09-11,Credit Rating,credit rating upgrade,-2.6,,,credit rating upgrade
 PIRAMALFIN,2026-09-11,Credit Rating,credit rating upgrade,-6.4,,,credit rating upgrade
 GLENMARK,2026-09-11,Credit Rating,credit rating upgrade,-3.0,,,credit rating upgrade
-APARINDS,2026-09-10,Credit Rating- Revision,credit rating upgrade,8.1,,,credit rating upgrade
-RATNAMANI,2026-09-10,Credit Rating,credit rating upgrade,-6.1,,,credit rating upgrade
+APARINDS,2026-09-10,Credit Rating- Revision,credit rating upgrade,8.1,-8.2,,credit rating upgrade
+RATNAMANI,2026-09-10,Credit Rating,credit rating upgrade,-6.1,-18.8,,credit rating upgrade
 RELIANCE,2026-09-09,Credit Rating,credit rating upgrade,-4.8,7.3,,credit rating upgrade
 RPEL,2026-09-09,Credit Rating- Revision,credit rating upgrade,7.5,29.6,,credit rating upgrade
 LT,2026-09-09,Bagging/Receiving of orders/contracts,order ≈108% of annual revenue (after firmness haircut),-1.9,9.2,,order
@@ -126,7 +125,6 @@ JAINREC,2026-08-28,Credit Rating- Revision,credit rating upgrade,3.3,3.4,,credit
 MAHLOG,2026-08-28,Credit Rating,credit rating upgrade,12.9,-3.2,,credit rating upgrade
 UNIONBANK,2026-08-27,Credit Rating- New,credit rating upgrade,1.4,19.8,,credit rating upgrade
 TEJASNET,2026-08-27,Bagging/Receiving of orders/contracts,order ≈62% of annual revenue (after firmness haircut),2.3,-16.0,,order
-AMBIKCO,2026-08-27,Credit Rating,credit rating upgrade,-1.8,-5.9,,credit rating upgrade
 IDBI,2026-08-27,Credit Rating,credit rating upgrade,-4.8,-9.8,,credit rating upgrade
 PNCINFRA,2026-08-26,Credit Rating,credit rating upgrade,-27.8,-30.5,,credit rating upgrade
 SAMMAANCAP,2026-08-26,Credit Rating- Revision,credit rating upgrade,-1.7,-11.1,,credit rating upgrade
@@ -195,7 +193,6 @@ JSWSTEEL,2026-07-30,Credit Rating- Revision,credit rating upgrade,4.6,3.8,,credi
 ASTRAMICRO,2026-07-30,Bagging/Receiving of orders/contracts,order ≈39% of annual revenue (after firmness haircut),-2.9,-3.9,,order
 GROWW,2026-07-30,Credit Rating,credit rating upgrade,1.7,2.2,,credit rating upgrade
 DABUR,2026-07-30,Credit Rating,credit rating upgrade,-10.0,-10.8,,credit rating upgrade
-AMBIKCO,2026-07-30,Credit Rating- Revision,credit rating upgrade,-4.4,-9.7,,credit rating upgrade
 YASHO,2026-07-30,Credit Rating,credit rating upgrade,34.3,23.7,,credit rating upgrade
 LT,2026-07-30,Bagging/Receiving of orders/contracts,order ≈108% of annual revenue (after firmness haircut),1.6,-1.7,,order
 MTARTECH,2026-07-30,Bagging/Receiving of orders/contracts,order ≈76% of annual revenue (after firmness haircut),29.2,28.8,,order
@@ -312,8 +309,8 @@ KMEW,2026-06-20,Bagging/Receiving of orders/contracts,order ≈20% of annual rev
 NUVAMA,2026-06-19,Credit Rating,credit rating upgrade,6.2,0.7,,credit rating upgrade
 GRAVITA,2026-06-19,Credit Rating- Revision,credit rating upgrade,4.7,-2.2,,credit rating upgrade
 ROLEXRINGS,2026-06-19,Credit Rating,credit rating upgrade,9.3,20.5,,credit rating upgrade
-CENTRALBK,2026-06-18,Credit Rating- New,credit rating upgrade,-1.8,-6.2,,credit rating upgrade
-MANINDS,2026-06-18,Bagging/Receiving of orders/contracts,order ≈26% of annual revenue (after firmness haircut),-8.0,49.6,,order
+CENTRALBK,2026-06-18,Credit Rating- New,credit rating upgrade,-1.8,-6.2,12.8,credit rating upgrade
+MANINDS,2026-06-18,Bagging/Receiving of orders/contracts,order ≈26% of annual revenue (after firmness haircut),-8.0,49.6,20.6,order
 BANKBARODA,2026-06-17,Credit Rating,credit rating upgrade,-12.8,-16.7,8.4,credit rating upgrade
 STLTECH,2026-06-17,Credit Rating,credit rating upgrade,-13.3,40.7,4.2,credit rating upgrade
 SENCO,2026-06-16,Credit Rating,credit rating upgrade,6.4,2.0,-11.4,credit rating upgrade
@@ -383,7 +380,6 @@ ARIS,2026-05-06,Bagging/Receiving of orders/contracts,order ≈57% of annual rev
 LT,2026-05-06,Bagging/Receiving of orders/contracts,order ≈108% of annual revenue (after firmness haircut),1.5,-3.3,-4.3,order
 SYRMA,2026-05-05,Credit Rating,credit rating upgrade,11.4,21.6,37.9,credit rating upgrade
 KIRLPNU,2026-05-05,Credit Rating- Revision,credit rating upgrade,4.7,-7.2,-20.8,credit rating upgrade
-GANESHCP,2026-05-05,Credit Rating,credit rating upgrade,7.9,-18.6,-20.7,credit rating upgrade
 LT,2026-05-05,Bagging/Receiving of orders/contracts,order ≈101% of annual revenue (after firmness haircut),-0.2,-7.3,-7.5,order
 EMSLIMITED,2026-05-04,Bagging/Receiving of orders/contracts,order ≈22% of annual revenue (after firmness haircut),-13.6,14.9,-11.7,order
 MASFIN,2026-05-01,Credit Rating,credit rating upgrade,-9.1,-9.2,-21.6,credit rating upgrade
@@ -501,9 +497,9 @@ SAIPARENT,2026-08-25,Bagging/Receiving of orders/contracts,order ≈30% of annua
 PVRINOX,2026-11-13,Credit Rating- Revision,credit rating upgrade,,,,credit rating upgrade
 IMAGICAA,2026-11-13,Preferential issue,promoter puts in 10.51% of market cap at 100% of market price,,,,promoter puts in
 E2E,2026-11-13,Credit Rating- Revision,credit rating upgrade,,,,credit rating upgrade
-AYE,2026-11-11,Credit Rating- Revision,credit rating upgrade,,,,credit rating upgrade
-ADANIPOWER,2026-11-10,Credit Rating,credit rating upgrade,,,,credit rating upgrade
-IIFL,2026-11-10,Preferential issue,promoter puts in 23.44% of market cap at 100% of market price,,,,promoter puts in
+AYE,2026-11-11,Credit Rating- Revision,credit rating upgrade,-13.8,,,credit rating upgrade
+ADANIPOWER,2026-11-10,Credit Rating,credit rating upgrade,-8.9,,,credit rating upgrade
+IIFL,2026-11-10,Preferential issue,promoter puts in 23.44% of market cap at 100% of market price,-19.9,,,promoter puts in
 SHALPAINTS,2026-08-13,Preferential issue,promoter puts in 858.64% of market cap at 100% of market price,1.1,4.0,,promoter puts in
 SANGHVIMOV,2026-11-20,Credit Rating,credit rating upgrade,,,,credit rating upgrade
 HILINFRA,2026-11-19,Bagging/Receiving of orders/contracts,order ≈28% of annual revenue (after firmness haircut),,,,order
@@ -543,3 +539,4 @@ MANAKSTEEL,2026-08-10,Capacity addition,capex ≥30% of market cap,34.3,57.9,,ca
 LLOYDSENGG,2026-12-09,Credit Rating- Revision,credit rating upgrade,,,,credit rating upgrade
 UPL,2026-12-08,Preferential issue,promoter puts in 12.51% of market cap at 100% of market price,,,,promoter puts in
 CENTUM,2026-12-07,Credit Rating,credit rating upgrade,,,,credit rating upgrade
+ARVINDFASN,2026-12-10,Credit Rating,credit rating upgrade,,,,credit rating upgrade

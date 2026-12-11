@@ -1,4 +1,4 @@
-# LLOYDSENGG — source filing text (extracted 2026-12-09 from NSE PDFs; first 8000 characters each)
+# LLOYDSENGG — source filing text (extracted 2026-12-10 from NSE PDFs; first 8000 characters each)
 
 ## 2026-12-09 · Credit Rating- Revision
 Source: https://nsearchives.nseindia.in/corporate/LSIL_09122026155619_Covering_Letter_-_India_Ratings_signed.pdf

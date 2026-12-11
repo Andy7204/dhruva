@@ -1,4 +1,4 @@
-# NITINSPIN — source filing text (extracted 2026-12-09 from NSE PDFs; first 8000 characters each)
+# NITINSPIN — source filing text (extracted 2026-12-10 from NSE PDFs; first 8000 characters each)
 
 ## 2026-12-01 · Commencement of commercial production/operations
 Source: https://nsearchives.nseindia.in/corporate/NITINSPIN_01122026143542_INTIMATION.pdf

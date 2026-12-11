@@ -1,8 +1,8 @@
 # UPL — UPL Limited (Chemicals)
-Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-10 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 70.8 · Stage 2 score 176.9 · score 20 sessions ago 45.4 · 60 sessions ago 45.1
-Price ₹551.80 · 12-month return -27.1% · -31.5% from 52-week high · RS rank 26.6 · stage-2 trend False · turnover ₹156.44 cr/day
+Stage 1 score 70.8 · Stage 2 score 176.9 · score 20 sessions ago 45.2 · 60 sessions ago 45.1
+Price ₹549.50 · 12-month return -27.6% · -31.8% from 52-week high · RS rank 26.8 · stage-2 trend False · turnover ₹151.97 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 28.7% · QoQ % (previous QoQ -44.5%) · quarters of sequential growth in last 4: 3
@@ -15,7 +15,7 @@ CFO/PAT 4.09 · class: healthy · receivables growth 17.0% vs revenue 10.9% · i
 Net debt/EBITDA 1.74 · interest cover 2.5 · dilution -0.0% · ROE 5.5% · EBITDA/invested capital 16.3%
 
 ## Valuation
-Market cap ₹46581 cr · TTM P/E  · PEG  · EV/EBITDA 6.8 · EPS growth minus 12-month price return  pts
+Market cap ₹46387 cr · TTM P/E  · PEG  · EV/EBITDA 6.8 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
 44 peers · 73% growing revenue >20% · 39% expanding EBITDA margin · median revenue YoY 27.9%

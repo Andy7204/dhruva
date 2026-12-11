@@ -1,8 +1,8 @@
 # SAKAR — Sakar Healthcare Limited (Unclassified)
-Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-10 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
-Stage 1 score 84.2 · Stage 2 score 91.0 · score 20 sessions ago 82.4 · 60 sessions ago 
-Price ₹1078.75 · 12-month return 179.8% · -9.2% from 52-week high · RS rank 94.6 · stage-2 trend True · turnover ₹6.94 cr/day
+Stage 1 score 84.2 · Stage 2 score 91.0 · score 20 sessions ago 82.5 · 60 sessions ago 
+Price ₹1088.95 · 12-month return 189.7% · -8.4% from 52-week high · RS rank 94.5 · stage-2 trend True · turnover ₹7.01 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 51.9% · QoQ % (previous QoQ 2.6%) · quarters of sequential growth in last 4: 4
@@ -15,10 +15,10 @@ CFO/PAT 1.62 · class: healthy · receivables growth 63.0% vs revenue 41.8% · i
 Net debt/EBITDA 0.99 · interest cover 12.2 · dilution 1.4% · ROE 9.4% · EBITDA/invested capital 18.0%
 
 ## Valuation
-Market cap ₹2400 cr · TTM P/E  · PEG  · EV/EBITDA 34.8 · EPS growth minus 12-month price return  pts
+Market cap ₹2423 cr · TTM P/E  · PEG  · EV/EBITDA 35.1 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
-674 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
+666 peers · 54% growing revenue >20% · 44% expanding EBITDA margin · median revenue YoY 22.1%
 
 Discovery score 3.7 (order intensity 180d 0.00, capacity +0%, promoter money 0.0% of mcap, core margin QoQ change -1.3 pts, turnaround False) · fast lane: False · source: confirmation
 

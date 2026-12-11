@@ -1,8 +1,8 @@
 # CENTUM — Centum Electronics Limited (Capital Goods)
-Evidence dossier generated 2026-12-09 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
+Evidence dossier generated 2026-12-10 by Stage 2. Numbers are CALCULATIONS from Yahoo Finance data; filings are FACTS from NSE.
 
 Stage 1 score 58.4 · Stage 2 score 163.4 · score 20 sessions ago 59.5 · 60 sessions ago 59.5
-Price ₹4424.10 · 12-month return 93.1% · -10.1% from 52-week high · RS rank 89.3 · stage-2 trend True · turnover ₹76.63 cr/day
+Price ₹4360.80 · 12-month return 88.2% · -11.4% from 52-week high · RS rank 85.1 · stage-2 trend True · turnover ₹78.71 cr/day
 
 ## Earnings (latest quarter vs same quarter last year)
 Revenue YoY 58.5% · QoQ % (previous QoQ -40.0%) · quarters of sequential growth in last 4: 3
@@ -15,7 +15,7 @@ CFO/PAT  · class: healthy · receivables growth -2.2% vs revenue 28.7% · inven
 Net debt/EBITDA 0.58 · interest cover 2.4 · dilution 0.2% · ROE -13.6% · EBITDA/invested capital 31.3%
 
 ## Valuation
-Market cap ₹6531 cr · TTM P/E  · PEG  · EV/EBITDA 45.5 · EPS growth minus 12-month price return  pts
+Market cap ₹6437 cr · TTM P/E  · PEG  · EV/EBITDA 44.9 · EPS growth minus 12-month price return  pts
 
 ## Industry (same NSE industry, this scan)
 120 peers · 66% growing revenue >20% · 28% expanding EBITDA margin · median revenue YoY 32.0%
@@ -30,6 +30,7 @@ Discovery score 30.0 (order intensity 180d 0.00, capacity +0%, promoter money 0.
 Flags: none
 
 ## Recent relevant NSE filings (newest first)
+- 2026-12-10 · Analysts/Institutional Investor Meet/Con. Call Updates · Centum Electronics Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.in/corporate/CENTUME_10122026175526_Intimation.pdf
 - 2026-12-07 · Press Release · Centum Electronics Limited has informed the Exchange regarding a press release dated December 07, 2026, titled "Rafael and Centum Electronics to Establish Joint Venture for Advanced Defence Systems". · https://nsearchives.nseindia.in/corporate/CENTUME_07122026185056_Pressreleaseintimation.pdf
 - 2026-12-07 · Credit Rating · Centum Electronics Limited has informed the Exchange about Credit Rating · https://nsearchives.nseindia.in/corporate/CENTUME_07122026151819_Intimation.pdf
 - 2026-11-24 · Press Release · Centum Electronics Limited has informed the Exchange regarding a press release dated November 24, 2026, titled "Centum Electronics and Pixxel Sign MoU to Advance Indigenous Satellite Payload Technolog · https://nsearchives.nseindia.in/corporate/CENTUME_24112026200606_PixxelMOUIntimation.pdf
@@ -44,6 +45,5 @@ Flags: none
 - 2026-10-08 · Analysts/Institutional Investor Meet/Con. Call Updates · Centum Electronics Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.com/corporate/CENTUME_08102026180337_Intimation.pdf
 - 2026-09-21 · Analysts/Institutional Investor Meet/Con. Call Updates · Centum Electronics Limited has informed the Exchange about Schedule of meet and Presentation · https://nsearchives.nseindia.com/corporate/CENTUME_21092026191110_IntimationNDRIP.pdf
 - 2026-09-17 · Credit Rating · Centum Electronics Limited has informed the Exchange about Credit Rating · https://nsearchives.nseindia.com/corporate/CENTUME_17092026181542_CreditRatingIntimation.pdf
-- 2026-09-02 · Analysts/Institutional Investor Meet/Con. Call Updates · Centum Electronics Limited has informed the Exchange about Schedule of meet · https://nsearchives.nseindia.com/corporate/CENTUME_02092026192843_Intimation.pdf
 
 Not available from free data: consensus estimates and revisions, order-book size, capacity and utilization, promoter pledges. Stage 3 must source these from filings, presentations and credible reports, or mark them unknown.
