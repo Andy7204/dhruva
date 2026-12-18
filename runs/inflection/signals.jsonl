@@ -595,3 +595,6 @@
 {"date": "2026-12-11", "desc": "Credit Rating- Revision", "logged_on": "2026-12-11", "price": 119.5199966430664, "reasons": "credit rating upgrade", "symbol": "LCCPROJECT"}
 {"date": "2026-12-15", "desc": "Credit Rating", "logged_on": "2026-12-15", "price": 290.6499938964844, "reasons": "credit rating upgrade", "symbol": "FSL"}
 {"date": "2026-12-16", "desc": "Credit Rating- Revision", "logged_on": "2026-12-17", "price": 195.19000244140625, "reasons": "credit rating upgrade", "symbol": "CUB"}
+{"date": "2026-12-18", "desc": "Credit Rating", "logged_on": "2026-12-18", "price": 250.27000427246094, "reasons": "credit rating upgrade", "symbol": "JNPR"}
+{"date": "2026-12-18", "desc": "Credit Rating- Revision", "logged_on": "2026-12-18", "price": 14.600000381469727, "reasons": "credit rating upgrade", "symbol": "HCC"}
+{"date": "2026-12-18", "desc": "Credit Rating", "logged_on": "2026-12-18", "price": 171.99000549316406, "reasons": "credit rating upgrade", "symbol": "BANKINDIA"}
