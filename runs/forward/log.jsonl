@@ -226,3 +226,7 @@
 {"book": "B", "date": "2026-12-22", "liquidation_value": 961738.7, "nav": 961738.7, "pending_target": null, "recorded_at": "2026-12-22T19:46:26.216668+00:00", "weights": {"GOLD": 0.1731, "MOM30": 0.6463, "NDX": 0.1806}}
 {"book": "C", "date": "2026-12-22", "liquidation_value": 900396.28, "nav": 900396.28, "pending_target": null, "recorded_at": "2026-12-22T19:46:26.216668+00:00", "weights": {"MIDMOM50": 1.0}}
 {"book": "N50", "date": "2026-12-22", "liquidation_value": 1107005.18, "nav": 1135398.55, "pending_target": null, "recorded_at": "2026-12-22T19:46:26.216668+00:00", "weights": {"N50": 1.0}}
+{"book": "A", "date": "2026-12-23", "liquidation_value": 995706.72, "nav": 995706.72, "pending_target": null, "recorded_at": "2026-12-23T19:25:33.949397+00:00", "weights": {"GOLD": 0.2495, "MIDMOM50": 0.7505}}
+{"book": "B", "date": "2026-12-23", "liquidation_value": 961534.35, "nav": 961534.35, "pending_target": null, "recorded_at": "2026-12-23T19:25:33.949397+00:00", "weights": {"GOLD": 0.1738, "MOM30": 0.6474, "NDX": 0.1787}}
+{"book": "C", "date": "2026-12-23", "liquidation_value": 904446.65, "nav": 904446.65, "pending_target": null, "recorded_at": "2026-12-23T19:25:33.949397+00:00", "weights": {"MIDMOM50": 1.0}}
+{"book": "N50", "date": "2026-12-23", "liquidation_value": 1109149.48, "nav": 1138106.53, "pending_target": null, "recorded_at": "2026-12-23T19:25:33.949397+00:00", "weights": {"N50": 1.0}}
